@@ -16,7 +16,7 @@ time, so not minerals and herbs together, and tracking turns off when you die.
 With gold to spare you can skip to about 105 by smelting bought ore: see the Smelting
 section.
 ------------------------------------------------------------------------------------------------
-TRAIN: |cFF1EFF00[Apprentice Mining]|r (10 Copper)
+TRAIN: |cFF1EFF00[Apprentice Mining]|r (10c)
       |cFFFF0000[H]|r |cFF33FF99[Norzsh]|r / |cFF33FF99[The Den, Durotar]|r
       |cFFFF0000[H]|r |cFF33FF99[Vartha Rockmane]|r / |cFF33FF99[Camp Narache, Mulgore]|r
       |cFFFF0000[H]|r |cFF33FF99[Walter Mason]|r / |cFF33FF99[Deathknell, Tirisfal Glades]|r
@@ -28,7 +28,7 @@ NOTE: These junior trainers only teach up to skill 75.
 Zephras Isle (Skyborne): there is no trainer in Thendal Village. Take the quest
 |cFFFFD700[! Harvesting Windstones]|r and pick |cFFFFFFFF[Mining for Dummies]|r as the reward.
 ------------------------------------------------------------------------------------------------
-TRAIN: |cFF1EFF00[Journeyman Mining]|r (Requires Mining 50; 5 Silver; Raises Cap [75] > [150])
+TRAIN: |cFF1EFF00[Journeyman Mining]|r (Requires Mining 50; 5s; Raises Cap [75] > [150])
 Learn it from a main trainer, not a junior trainer: see the Trainers section.
 ------------------------------------------------------------------------------------------------
 Ore List:
@@ -73,7 +73,7 @@ Ore List:
 |cFFFFFFFF[Silver Vein]|r (Mining 75)
 |cFFFFFFFF[Incendicite Mineral Vein]|r (Wetlands cave)
 ------------------------------------------------------------------------------------------------
-TRAIN: |cFF1EFF00[Expert Mining]|r (Requires Mining 125; 50 Silver; Raises Cap [150] > [225])
+TRAIN: |cFF1EFF00[Expert Mining]|r (Requires Mining 125; 50s; Raises Cap [150] > [225])
 Trainers: see the Trainers section.
 ------------------------------------------------------------------------------------------------
 ZONE OPTIONS:
@@ -126,6 +126,8 @@ Gold: Smelt Gold is learned from the trainer at 155 and gives a point every time
 until 170. About 25 Gold Ore takes you from 155 to around 177.
 ------------------------------------------------------------------------------------------------
 ZONE OPTIONS:
+|cFF33FF99Riverglades|r - Recommended for higher-level characters or those with a mount; it's full
+      of Iron Deposits. Follow the map.
 |cFF33FF99Thousand Needles|r - The safest option for lower-level characters (around level 30).
 |cFF33FF99Arathi Highlands|r - For higher-level characters or those with a mount. There are four
       caves: go to the end of each to see all the veins. Low-level players should skip
@@ -137,6 +139,7 @@ ZONE OPTIONS:
                 { name = "Gold Ore", level = 155 },
             },
             zones = {
+                {name = "Riverglades", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\Mining\\Riverglades", aspect = 1.5}},
                 {name = "Thousand Needles", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\Mining\\ThousandNeedles", aspect = 1.5}},
                 {name = "Arathi Highlands", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\Mining\\ArathiHighlands", aspect = 1.5}},
                 {name = "Desolace", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\Mining\\Desolace", aspect = 1.5}}
@@ -149,7 +152,7 @@ Ore List:
 |cFFFFFFFF[Mithril Deposit]|r (Mining 175)
 |cFFFFFFFF[Truesilver Deposit]|r (Mining 230)
 ------------------------------------------------------------------------------------------------
-TRAIN: |cFF1EFF00[Artisan Mining]|r (Requires Mining 200; 5 Gold; Raises Cap [225] > [300])
+TRAIN: |cFF1EFF00[Artisan Mining]|r (Requires Mining 200; 5g; Raises Cap [225] > [300])
 Trainers: see the Trainers section.
 ------------------------------------------------------------------------------------------------
 ZONE OPTIONS:
@@ -265,8 +268,8 @@ Journeyman, Expert and Artisan trainers:
       |cFFFFD700[N]|r |cFF33FF99[Messana Crestwind]|r / |cFF33FF99[Shen'dar Village, Zephras Isle]|r
 NOTE: Darnassus has no Mining trainer; the nearest is Kurdram Stonehammer in Auberdine.
 ------------------------------------------------------------------------------------------------
-Training costs: Apprentice 10 Copper, Journeyman 5 Silver, Expert 50 Silver,
-Artisan 5 Gold. No character level is required for any rank.
+Training costs: Apprentice 10c, Journeyman 5s, Expert 50s,
+Artisan 5g. No character level is required for any rank.
 ------------------------------------------------------------------------------------------------
 Mining Pick vendors:
       |cFFFF0000[H]|r |cFF33FF99[Norzsh]|r / |cFF33FF99[Valley of Trials, Durotar]|r
