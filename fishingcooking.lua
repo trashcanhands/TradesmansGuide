@@ -252,7 +252,7 @@ FishingCooking = {
     },
     {
       title = "|cFF1EFF00[Expert Fishing: The Bass And You]|r",
-      req = "Cost: 1 Gold",
+      req = "Cost: 1g",
       chips = {
         { color = "FFD700", name = "Old Man Heming", loc = "Booty Bay, Stranglethorn Vale" },
       },

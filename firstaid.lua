@@ -171,7 +171,7 @@ FirstAid = {
 "",
 "------------------------------------------------------------------------------------------------",
 "ACQUIRE:",
-"      |cFF1EFF00[Manual: Major Healing Potion]|r (8 Gold)",
+"      |cFF1EFF00[Manual: Major Healing Potion]|r (8g)",
 "WHERE:",
 "      |cFFFFD700[N]|r |cFF33FF99[Pexmit]|r / |cFF33FF99[Dae'gun, Mount Hyjal]|r",
 "NOTE: Pexmit spawns at several spots in Dae'gun and is usually a bit hidden. He has been",
@@ -194,7 +194,7 @@ FirstAid = {
   vendorRecipes = {
     {
       title = "|cFF1EFF00[Manual: Major Healing Potion]|r",
-      req = "Cost: 8 Gold",
+      req = "Cost: 8g",
       chips = {
         { color = "FFD700", name = "Pexmit", loc = "Dae'gun, Mount Hyjal" },
       },

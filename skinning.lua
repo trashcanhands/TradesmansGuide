@@ -15,7 +15,7 @@ it differs: mobs level 1-10 need 1, a level 11 mob needs 10, and each level afte
 adds 10 (level 15 needs 50, level 19 needs 90).
 |cFFFFFFFF[Enchant Gloves - Skinning]|r lets you skin mobs one level higher.
 ------------------------------------------------------------------------------------------------
-TRAIN: |cFF1EFF00[Apprentice Skinning]|r (10 Copper)
+TRAIN: |cFF1EFF00[Apprentice Skinning]|r (10c)
       |cFFFF0000[H]|r |cFF33FF99[Kagil]|r / |cFF33FF99[The Den, Durotar]|r
       |cFFFF0000[H]|r |cFF33FF99[Nawka Wildsong]|r / |cFF33FF99[Camp Narache, Mulgore]|r
       |cFFFF0000[H]|r |cFF33FF99[Margaret Weaver]|r / |cFF33FF99[Deathknell, Tirisfal Glades]|r
@@ -27,7 +27,7 @@ NOTE: These junior trainers only teach up to skill 75.
 Zephras Isle (Skyborne): there is no trainer in Thendal Village. Take the quest
 |cFFFFD700[! Harvesting Windstones]|r and pick |cFFFFFFFF[Pelt Collecting for Beginners]|r as the reward.
 ------------------------------------------------------------------------------------------------
-TRAIN: |cFF1EFF00[Journeyman Skinning]|r (Requires Skinning 50; 5 Silver; Raises Cap [75] > [150])
+TRAIN: |cFF1EFF00[Journeyman Skinning]|r (Requires Skinning 50; 5s; Raises Cap [75] > [150])
 Learn it from a main trainer, not a junior trainer: see the Trainers section.
 ------------------------------------------------------------------------------------------------
 ZONE OPTIONS:
@@ -44,7 +44,7 @@ Any starting zone works until about level 10.
         {
             title = "Levels: [75-150]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
             description = [[------------------------------------------------------------------------------------------------
-TRAIN: |cFF1EFF00[Expert Skinning]|r (Requires Skinning 125; 50 Silver; Raises Cap [150] > [225])
+TRAIN: |cFF1EFF00[Expert Skinning]|r (Requires Skinning 125; 50s; Raises Cap [150] > [225])
 Trainers: see the Trainers section.
 ------------------------------------------------------------------------------------------------
 ZONE OPTIONS:
@@ -69,7 +69,7 @@ ZONE OPTIONS:
         {
             title = "Levels: [150-225]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
             description = [[------------------------------------------------------------------------------------------------
-TRAIN: |cFF1EFF00[Artisan Skinning]|r (Requires Skinning 200; 5 Gold; Raises Cap [225] > [300])
+TRAIN: |cFF1EFF00[Artisan Skinning]|r (Requires Skinning 200; 5g; Raises Cap [225] > [300])
 Trainers: see the Trainers section.
 ------------------------------------------------------------------------------------------------
 ZONE OPTIONS (pick one):
@@ -140,8 +140,8 @@ Journeyman, Expert and Artisan trainers:
       |cFFFFD700[N]|r |cFF33FF99[Ishlee Breezewhisper]|r / |cFF33FF99[Valanaar, Zephras Isle]|r
       |cFFFFD700[N]|r |cFF33FF99[Mendalass Tattermend]|r / |cFF33FF99[Shen'dar Village, Zephras Isle]|r
 ------------------------------------------------------------------------------------------------
-Training costs: Apprentice 10 Copper, Journeyman 5 Silver, Expert 50 Silver,
-Artisan 5 Gold. No character level is required for any rank.
+Training costs: Apprentice 10c, Journeyman 5s, Expert 50s,
+Artisan 5g. No character level is required for any rank.
 ------------------------------------------------------------------------------------------------]]
         },
         {

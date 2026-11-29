@@ -13,7 +13,7 @@ Professions window and put it on your action bar. You can only track one thing a
 time, so not herbs and minerals together, and tracking turns off when you die.
 The routes favor Herbalism speed, so they do not always pick the best herbs for Alchemy.
 ------------------------------------------------------------------------------------------------
-TRAIN: |cFF1EFF00[Apprentice Herbalism]|r (10 Copper)
+TRAIN: |cFF1EFF00[Apprentice Herbalism]|r (10c)
       |cFFFF0000[H]|r |cFF33FF99[Zor'la]|r / |cFF33FF99[Valley of Trials, Durotar]|r
       |cFFFF0000[H]|r |cFF33FF99[Garan Sunstrider]|r / |cFF33FF99[Camp Narache, Mulgore]|r
       |cFFFF0000[H]|r |cFF33FF99[Florence Nightshade]|r / |cFF33FF99[Deathknell, Tirisfal Glades]|r
@@ -25,7 +25,7 @@ NOTE: These junior trainers only teach up to skill 75.
 Zephras Isle (Skyborne): there is no trainer in Thendal Village. Take the quest
 |cFFFFD700[! Harvesting Windstones]|r and pick |cFFFFFFFF[Wild Harvest]|r as the reward.
 ------------------------------------------------------------------------------------------------
-TRAIN: |cFF1EFF00[Journeyman Herbalism]|r (Requires Herbalism 50; 5 Silver; Raises Cap [75] > [150])
+TRAIN: |cFF1EFF00[Journeyman Herbalism]|r (Requires Herbalism 50; 5s; Raises Cap [75] > [150])
 Learn it from a main trainer, not a junior trainer: see the Trainers section.
 ------------------------------------------------------------------------------------------------
 Herb List:
@@ -91,7 +91,7 @@ ZONE OPTIONS:
         {
             title = "Levels: [115-170]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
             description = [[------------------------------------------------------------------------------------------------
-TRAIN: |cFF1EFF00[Expert Herbalism]|r (Requires Herbalism 125; 50 Silver; Raises Cap [150] > [225])
+TRAIN: |cFF1EFF00[Expert Herbalism]|r (Requires Herbalism 125; 50s; Raises Cap [150] > [225])
 Trainers: see the Trainers section.
 ------------------------------------------------------------------------------------------------
 Herb List:
@@ -150,7 +150,7 @@ ZONE OPTIONS:
         {
             title = "Levels: [205-230]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
             description = [[------------------------------------------------------------------------------------------------
-TRAIN: |cFF1EFF00[Artisan Herbalism]|r (Requires Herbalism 200; 5 Gold; Raises Cap [225] > [300])
+TRAIN: |cFF1EFF00[Artisan Herbalism]|r (Requires Herbalism 200; 5g; Raises Cap [225] > [300])
 Learn it before you leave: neither Tanaris nor Searing Gorge has a trainer, and
 without it you have to fly back at 225. Trainers: see the Trainers section.
 ------------------------------------------------------------------------------------------------
@@ -253,8 +253,8 @@ Journeyman, Expert and Artisan trainers:
       |cFFFFD700[N]|r |cFF33FF99[Syriel Nightrain]|r / |cFF33FF99[Valanaar, Zephras Isle]|r
 NOTE: Herbalist Pomeroy is in a cottage in the hills between Stormwind and Northshire.
 ------------------------------------------------------------------------------------------------
-Training costs: Apprentice 10 Copper, Journeyman 5 Silver, Expert 50 Silver,
-Artisan 5 Gold. No character level is required for any rank.
+Training costs: Apprentice 10c, Journeyman 5s, Expert 50s,
+Artisan 5g. No character level is required for any rank.
 ------------------------------------------------------------------------------------------------
 Skill bonuses:
 |cFFFFFFFF[Enchant Gloves - Herbalism]|r +2 and |cFFFFFFFF[Enchant Gloves - Advanced Herbalism]|r +5, from an

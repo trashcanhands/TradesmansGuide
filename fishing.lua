@@ -27,7 +27,7 @@ Fishing = {
 "",
 "------------------------------------------------------------------------------------------------",
 "TRAIN:",
-"      |cFF1EFF00[Apprentice Fishing]|r (1 Silver)",
+"      |cFF1EFF00[Apprentice Fishing]|r (1s)",
 "WHERE (Alliance):",
 "      |cFF66B2FF[A]|r |cFF33FF99[Lee Brown]|r / |cFF33FF99[Crystal Lake, Elwynn Forest]|r",
 "      |cFF66B2FF[A]|r |cFF33FF99[Paxton Ganter]|r / |cFF33FF99[Iceflow Lake, Dun Morogh]|r",
@@ -66,7 +66,7 @@ Fishing = {
 "------------------------------------------------------------------------------------------------",
 "TRAIN:",
 "      |cFF1EFF00[Journeyman Fishing]|r (Requires Character Level 10; Raises Cap [75] > [150])",
-"      Also requires: Fishing 50, 5 Silver",
+"      Also requires: Fishing 50, 5s",
 "WHERE:",
 "      Any Fishing trainer teaches this (listing capital cities since you've",
 "      likely left your starting-zone trainer by now):",
@@ -83,7 +83,7 @@ Fishing = {
 "------------------------------------------------------------------------------------------------",
 "ACQUIRE:",
 "      |cFF1EFF00[Expert Fishing - The Bass and You]|r (Requires Character Level 20;",
-"      Fishing 125; 1 Gold; Raises Cap [150] > [225])",
+"      Fishing 125; 1g; Raises Cap [150] > [225])",
 "WHERE:",
 "      |cFFFFD700[N]|r |cFF33FF99[Old Man Heming]|r / |cFF33FF99[Booty Bay, Stranglethorn Vale]|r",
 "      Also sold on the |cFFFFFF00[Auction House]|r",
@@ -122,7 +122,7 @@ Fishing = {
   vendorRecipes = {
     {
       title = "|cFF1EFF00[Expert Fishing: The Bass And You]|r",
-      req = "Cost: 1 Gold",
+      req = "Cost: 1g",
       note = "Also requires Character Level 20 and Fishing 125. Also sold on the Auction House.",
       chips = {
         { color = "FFD700", name = "Old Man Heming", loc = "Booty Bay, Stranglethorn Vale" },
