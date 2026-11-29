@@ -97,7 +97,7 @@ content = {
 "[|cFF33FFFF75-84|r]",
 "Craft: 60x |cFFFFFFFF[Coarse Grinding Stone]|r",
 "Requires: 120 |cFFFFFFFF[Coarse Stone]|r",
-"NOTE: Make all 60; you need them for the bracers at 95 and 115 and the gauntlets at 125",
+"NOTE: Make all 60; you need them for the bracers at 95 and 115 and the gauntlets at 126",
 "NOTE: These are green, so if you don't reach 84, start the Rough Bronze Leggings below instead",
 "",
 "[|cFF33FFFF84-95|r]",

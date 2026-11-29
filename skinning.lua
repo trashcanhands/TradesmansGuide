@@ -159,7 +159,7 @@ Camping items for Campfires:
       |cFFFFFFFF[Camp Chair]|r: skill 20, from the trainer
       |cFFFFFFFF[Field Guide]|r: skill 140, drops from Lady Anacondra in Wailing Caverns
       |cFFFFFFFF[Trapper's Workbench]|r: skill 300, Blueprint dropped by The Beast
-      in Upper Blackrock Spire or Houndmaster Loksey in Scarlet Monastery
+      in Upper Blackrock Spire and Houndmaster Loksey in Scarlet Monastery
 
 Skinning Legacy Perks:
 |cFF1EFF00[Bountiful Harvest]|r (5 ranks): +20% Scarce materials from

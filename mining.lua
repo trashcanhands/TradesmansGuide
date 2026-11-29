@@ -90,7 +90,8 @@ Respawns are fast, so mob levels matter: outlevel the mobs before farming a cave
 |cFFFF0000[H]|r |cFF33FF99Hillsbrad Foothills|r - Best if you prefer mining the normal way, but expect more
       competition since this is a popular area. The route loops around Tarren Mill, a Horde
       town; not clear how it works for Alliance, though you can probably avoid the guards.
-      Only tested on a Horde character.
+      Only tested on a Horde character. Mobs are level 22-26; outlevel them. Respawn rate is
+      fast.
 |cFF33FF99The Barrens|r - A straightforward route that is easy to follow. Popular, so expect
       competition.
 |cFF33FF99Ashenvale|r - No caves and few people, but the route may not support several miners
@@ -120,9 +121,9 @@ Ore List:
 |cFFFFFFFF[Gold Vein]|r (Mining 155)
 ------------------------------------------------------------------------------------------------
 SMELTING (optional):
-Iron: buy about 20 Iron Ore and smelt until 135. It rarely gives a point after that.
+Iron: buy about 20 Iron Ore and smelt until about 138. It rarely gives a point after that.
 Gold: Smelt Gold is learned from the trainer at 155 and gives a point every time
-until 170. About 22 Gold Ore takes you from 155 to 175.
+until 170. About 25 Gold Ore takes you from 155 to around 177.
 ------------------------------------------------------------------------------------------------
 ZONE OPTIONS:
 |cFF33FF99Thousand Needles|r - The safest option for lower-level characters (around level 30).
@@ -233,7 +234,7 @@ skill points.
 [|cFF33FFFF65-75|r]   Buy 70 |cFFFFFFFF[Tin Ore]|r and smelt 70 |cFFFFFFFF[Tin Bar]|r. Smelt Tin turns grey at 75.
 [|cFF33FFFF75-105|r]  Smelt 70 |cFFFFFFFF[Bronze Bar]|r from your Copper and Tin Bars. You may need a
             few more; you end up around 100-110.
-[|cFF33FFFF105-120|r] Smelt 35-45 |cFFFFFFFF[Silver Bar]|r. Check the price of Silver Ore first.
+[|cFF33FFFF105-120|r] Smelt about 43 |cFFFFFFFF[Silver Bar]|r. Check the price of Silver Ore first.
 
 Above 120 Silver gets expensive, so mine from there.
 Smelt Tin, Smelt Bronze and Smelt Silver are learned from your trainer.
@@ -301,6 +302,10 @@ A +5 bonus lets you mine Iron Deposits at 120 instead of 125.
         {
             title = "Forever Additions  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
             description = [[------------------------------------------------------------------------------------------------
+Ore now stacks to 20 (up from 10).
+Every starting zone has a Junior Mining Trainer; they teach only up to skill 75 and
+do not teach any smelting recipes.
+
 New Ore:
 |cFFFFFFFF[Heavy Thorium Ore]|r comes from |cFF1EFF00[Heavy Thorium Vein]|r, a rare spawn
 in Mount Hyjal.
@@ -322,7 +327,7 @@ skill 300.
 NOTE: Alchemists can transmute Heavy Thorium Bar into the existing Legionite Bar.
 
 Other new spawns: Poor Copper Veins in the starting areas; Chunks of Amber
-on Teldrassil.
+on Teldrassil. Both yield Copper Ore but only grant skill points up to 20.
 
 Camping items for Campfires:
       |cFFFFFFFF[Lodestone]|r: skill 20, from the trainer
