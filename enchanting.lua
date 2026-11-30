@@ -105,7 +105,7 @@ content = {
 "|cFF33FFFFLevels:|r [|cFF33FFFF70 - 150|r]",
 "------------------------------------------------------------------------------------------------",
 "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-"NOTE: Pick the path that matches what you bought at 20-70",
+"NOTE: Pick the path that matches what you bought at 21-70",
 "",
 "|cFF33FFFFStrange Dust path:|r",
 "[|cFF33FFFF70-85|r]",

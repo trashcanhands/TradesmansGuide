@@ -41,7 +41,7 @@ Fishing = {
 "      |cFF66B2FF[A]|r |cFF33FF99[Matthew Hooper]|r / |cFF33FF99[Lake Everstill, Redridge Mountains]|r",
 "      |cFF66B2FF[A]|r |cFF33FF99[Harold Riggs]|r / |cFF33FF99[Menethil Harbor, Wetlands]|r",
 "WHERE (Horde):",
-"      |cFFFF0000[H]|r |cFF33FF99[Lau'Tiki]|r / |cFF33FF99[Sen'jin Village, Durotar]|r",
+"      |cFFFF0000[H]|r |cFF33FF99[Lau'Tiki]|r / |cFF33FF99[Durotar]|r",
 "      |cFFFF0000[H]|r |cFF33FF99[Uthan Stillwater]|r / |cFF33FF99[Stonebull Lake, Mulgore]|r",
 "      |cFFFF0000[H]|r |cFF33FF99[Clyde Kellen]|r / |cFF33FF99[Brightwater Lake, Tirisfal Glades]|r",
 "      |cFFFF0000[H]|r |cFF33FF99[Lumak]|r / |cFF33FF99[Orgrimmar, Durotar]|r",
