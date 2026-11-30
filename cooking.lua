@@ -181,7 +181,6 @@ Cooking = {
 "Requires: 18 |cFFFFFFFF[Raw Nightfin Snapper]|r, 18 |cFF9D9D9D[Refreshing Spring Water]|r",
 "NOTE: Recipe from |cFFFFD700[N]|r |cFF33FF99[Gikkix]|r / |cFF33FF99[Steamwheedle Port, Tanaris]|r",
 "NOTE: Refreshing Spring Water is sold by innkeepers; skip the Auction House.",
-"NOTE: Fish turn green at 285; Nightfin Soup stays orange until 290.",
 "",
 "OR, if you're already fishing your own Raw Redgill:",
 "",

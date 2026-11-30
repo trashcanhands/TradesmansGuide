@@ -90,10 +90,9 @@ Respawns are fast, so mob levels matter: outlevel the mobs before farming a cave
 |cFFFF0000[H]|r |cFF33FF99Hillsbrad Foothills|r - Best if you prefer mining the normal way, but expect more
       competition since this is a popular area. The route loops around Tarren Mill, a Horde
       town; not clear how it works for Alliance, though you can probably avoid the guards.
-      Only tested on a Horde character. Mobs are level 22-26; outlevel them. Respawn rate is
-      fast.
+      Only tested on a Horde character.
 |cFF33FF99The Barrens|r - A straightforward route that is easy to follow. Popular, so expect
-      competition.
+      competition. Mobs are level 22-26; outlevel them. Respawn rate is fast.
 |cFF33FF99Ashenvale|r - No caves and few people, but the route may not support several miners
       at once. An Iron Deposit sometimes spawns in place of Tin; you cannot mine it yet.
 |cFF33FF99Stonetalon Mountains|r - Follow the map.
