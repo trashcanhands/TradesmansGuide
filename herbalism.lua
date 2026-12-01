@@ -255,18 +255,19 @@ NOTE: Herbalist Pomeroy is in a cottage in the hills between Stormwind and North
 ------------------------------------------------------------------------------------------------
 Training costs: Apprentice 10c, Journeyman 5s, Expert 50s,
 Artisan 5g. No character level is required for any rank.
-------------------------------------------------------------------------------------------------
-Skill bonuses:
-|cFFFFFFFF[Enchant Gloves - Herbalism]|r +2 and |cFFFFFFFF[Enchant Gloves - Advanced Herbalism]|r +5, from an
+------------------------------------------------------------------------------------------------]]
+        },
+        {
+            title = "Skill Bonuses  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            description = [[|cFFFFFFFF[Enchant Gloves - Herbalism]|r +2 and |cFFFFFFFF[Enchant Gloves - Advanced Herbalism]|r +5, from an
       enchanter
 |cFFFFFFFF[Herbalist's Gloves]|r +5, a world drop; check the Auction House
 |cFFFFFFFF[Goldthorn Tea]|r +15. The recipe is sold by Henry Stern in Razorfen Downs and needs
       Cooking 175: take the left path at the start, go to the stables at the end,
       break the walls and talk to him.
-|cFFFF0000[H]|r |cFFFFFFFF[Apothecary Gloves]|r +2, from the quest |cFF1EFF00[Serpentbloom]|r, given by
-      |cFF33FF99[Apothecary Zamah]|r in Thunder Bluff; the herbs it requires are picked up in
-      Wailing Caverns.
-------------------------------------------------------------------------------------------------]]
+|cFFFFFFFF[Apothecary Gloves]|r +2, from the quest |cFF1EFF00[Serpentbloom]|r, given by:
+      |cFFFF0000[H]|r |cFF33FF99[Apothecary Zamah]|r / |cFF33FF99[Thunder Bluff]|r
+NOTE: the herbs Serpentbloom requires are picked up in Wailing Caverns.]],
         },
         {
             title = "Forever Additions  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",

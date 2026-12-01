@@ -1430,16 +1430,20 @@ local function NewGatheringGuide(globalName, layout)
         end
         y = y - 18
 
-        local isTrainersPage = (ParseGatheringTitle(section.title) == "Trainers")
+        local pageLabel = ParseGatheringTitle(section.title)
+        local isTrainersPage = (pageLabel == "Trainers")
+        local isChipLayoutPage = isTrainersPage or (pageLabel == "Skill Bonuses")
 
-        if isTrainersPage then
+        if isChipLayoutPage then
             ui.notesFrame:Hide()
 
             local segments = {}
-            local apprenticeChips = ExtractApprenticeChips(data.sections[1].description)
-            if #apprenticeChips > 0 then
-                table.insert(segments, { kind = "text", text = "Apprentice trainers:" })
-                table.insert(segments, { kind = "chips", chips = apprenticeChips })
+            if isTrainersPage then
+                local apprenticeChips = ExtractApprenticeChips(data.sections[1].description)
+                if #apprenticeChips > 0 then
+                    table.insert(segments, { kind = "text", text = "Apprentice trainers:" })
+                    table.insert(segments, { kind = "chips", chips = apprenticeChips })
+                end
             end
             local ownSegments = ExtractChipSegments(SplitDescLines(section.description))
             for _, seg in ipairs(ownSegments) do
