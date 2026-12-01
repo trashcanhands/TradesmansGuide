@@ -145,6 +145,8 @@ FirstAid = {
 "      |cFF66B2FF[A]|r |cFF33FF99[Doctor Gustaf VanHowzen]|r / |cFF33FF99[Foothold Citadel, Dustwallow Marsh]|r",
 "NOTE: Save 15 patients and turn the quest in immediately on completion,",
 "using the Triage Bandages it provides, or it can be failed.",
+"NOTE: The quest itself is level 45, separate from the level-35/skill-225",
+"requirement to train and pick it up.",
 "------------------------------------------------------------------------------------------------",
 "",
 "------------------------------------------------------------------------------------------------",

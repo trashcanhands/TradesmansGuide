@@ -74,6 +74,8 @@ content = {
 "[|cFF33FFFF2-21|r]",
 "Craft: 19x |cFFFFFFFF[Enchant Bracer - Inferior Stamina]|r",
 "Requires: 19 |cFF1EFF00[Mote of Magic]|r",
+"NOTE: Disenchanting gives skill points too - disenchant a few spare items first to",
+"cut down how many of these you need to craft",
 "",
 "[|cFF33FFFF21-70|r]",
 "Craft: 49x |cFFFFFFFF[Enchant Chest - Inferior Stamina]|r",

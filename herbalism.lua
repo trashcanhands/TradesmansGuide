@@ -34,8 +34,8 @@ Herb List:
 |cFFFFFFFF[Earthroot]|r (Herbalism 15)
 ------------------------------------------------------------------------------------------------
 ZONE OPTIONS:
-Starting-zone herbs are plentiful and respawn fast: without a mount you can simply run
-in circles and pick them as they appear.
+Starting-zone herb respawn is so fast that without a mount you often can't even finish
+a full lap - you just run in circles and pick the herbs as you see them.
 |cFFFF0000[H]|r |cFF33FF99Durotar|r
 |cFFFF0000[H]|r |cFF33FF99Mulgore|r
 |cFFFF0000[H]|r |cFF33FF99Tirisfal Glades|r
@@ -280,7 +280,8 @@ Claw glove enchant. Frilled Lichen comes from Earthroot, Mageroyal,
 Briarthorn or Stranglekelp; Rosecap from Kingsblood, Fadeleaf or Goldthorn
 (the site says probably a few more). Marefoil comes from a rare glowing
 Dreamfoil and Demonsage from a rare glowing Mountain Silversage, both in
-Mount Hyjal. Stranglevine's location is not yet known.
+Mount Hyjal. Stranglevine's location is not yet known (the site guesses it's
+probably a higher-level herb).
 
 NOTE: the site states three of these six are "Scarce" materials - a chance
 to get one while picking other herbs, rather than being picked directly -
