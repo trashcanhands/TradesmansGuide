@@ -1675,14 +1675,16 @@ end
 local herbalismGuide = NewGatheringGuide("Herbalism", { mapHeight = 355 })
 local miningGuide = NewGatheringGuide("Mining", { mapHeight = 355 })
 local skinningGuide = NewGatheringGuide("Skinning", { mapHeight = 355 })
-local clothFarmingGuide = NewGatheringGuide("ClothFarming", { mapHeight = 355 })
+local woolFarmingGuide = NewGatheringGuide("WoolFarming", { mapHeight = 355 })
+local leatherFarmingGuide = NewGatheringGuide("LeatherFarming", { mapHeight = 355 })
 
 local SETS = {
     {
         tab = "Forever Updated",
         tabName = "ForeverTabButton",
         tip = "Guides sourced specifically for Forever",
-        gathering = { "Herbalism", "Mining", "Skinning", { "ClothFarming", "Cloth Farming" } },
+        gathering = { "Herbalism", "Mining", "Skinning" },
+        farming = { { "WoolFarming", "Wool Farming" }, { "LeatherFarming", "Leather Farming" } },
         crafting = {
             { "Alchemy", "Alchemy" },
             { "Blacksmithing", "Blacksmithing" },
@@ -2361,7 +2363,7 @@ local function ShowCraftProfession(globalName)
 end
 
 local gatherActions = {}
-for name, guide in pairs({ Herbalism = herbalismGuide, Mining = miningGuide, Skinning = skinningGuide, ClothFarming = clothFarmingGuide }) do
+for name, guide in pairs({ Herbalism = herbalismGuide, Mining = miningGuide, Skinning = skinningGuide, WoolFarming = woolFarmingGuide, LeatherFarming = leatherFarmingGuide }) do
     gatherActions[name] = function()
         craftTabBar:Hide()
         guide.display()
@@ -2426,7 +2428,7 @@ end
 for index, set in ipairs(SETS) do
     local frame = CreateFrame("Frame", nil, guideFrame)
     frame:SetWidth(150)
-    frame:SetHeight(700)
+    frame:SetHeight(760)
     frame:SetPoint("TOPLEFT", guideFrame, "TOPLEFT", 0, 0)
     setFrames[index] = frame
 
@@ -2462,6 +2464,17 @@ for index, set in ipairs(SETS) do
             ShowCraftProfession(globalName)
         end)
         y = y - 28
+    end
+
+    if set.farming then
+        y = y - 10
+        AddHeader(frame, "FARMING:", y)
+        y = y - 34
+        for _, entry in ipairs(set.farming) do
+            local globalName, label = entry[1], entry[2]
+            AddButton(frame, globalName .. "Button", label, y, gatherActions[globalName])
+            y = y - 28
+        end
     end
 
     if #SETS > 1 then
@@ -2528,7 +2541,7 @@ local HUB_CONTENT = {
     "----------------------------------------------------------------------------------------------",
     "GATHERING",
     "----------------------------------------------------------------------------------------------",
-    "|cFF1EFF00Herbalism|r, |cFF1EFF00Mining|r, |cFF1EFF00Skinning|r, |cFF1EFF00Cloth Farming|r",
+    "|cFF1EFF00Herbalism|r, |cFF1EFF00Mining|r, |cFF1EFF00Skinning|r",
     "",
     "----------------------------------------------------------------------------------------------",
     "CRAFTING",
@@ -2536,6 +2549,11 @@ local HUB_CONTENT = {
     "|cFF1EFF00Alchemy|r, |cFF1EFF00Blacksmithing|r, |cFF1EFF00Cooking|r, |cFF1EFF00Enchanting|r,",
     "|cFF1EFF00Engineering|r, |cFF1EFF00First Aid|r, |cFF1EFF00Fishing|r, |cFF1EFF00Fishing+Cooking|r,",
     "|cFF1EFF00Leatherworking|r, |cFF1EFF00Lockpicking|r, |cFF1EFF00Tailoring|r",
+    "",
+    "----------------------------------------------------------------------------------------------",
+    "FARMING",
+    "----------------------------------------------------------------------------------------------",
+    "|cFF1EFF00Wool Farming|r, |cFF1EFF00Leather Farming|r",
     "",
     "----------------------------------------------------------------------------------------------",
     "CAMPING & REPUTATION",
