@@ -90,7 +90,7 @@ ZONE OPTIONS (pick one):
             }
         },
         {
-            title = "Levels: [225-280]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [225-250]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
             description = [[------------------------------------------------------------------------------------------------
 ZONE:
 |cFF33FF99Feralas|r - Mount up and go to the yeti cave at Feral Scar Vale in southern Feralas.
@@ -98,17 +98,24 @@ ZONE:
       Horde come from Camp Mojache, Alliance from Feathermoon Stronghold.
 NOTE: Hulking Feral Scars (level 46) aren't skinnable until skill 230; farm the
       level 43-45 mobs until then.
+NOTE: When the cave empties out, skin the Frayfeather hippogryphs south of the cave
+      instead (Frayfeather Hippogryph, Stagwing, Skystormer, Patriarch; level 43-47)
+      until the yetis respawn. Skystormers (46) are skinnable from 230, Patriarchs (47)
+      from 235.
 ------------------------------------------------------------------------------------------------]],
             zones = {
                 {name = "Feralas", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\Skinning\\FeralasFeralScarVale", aspect = 1.5306}}
             }
         },
         {
-            title = "Levels: [280-300]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [250-300]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
             description = [[------------------------------------------------------------------------------------------------
 ZONE:
-|cFF33FF99Un'Goro Crater|r - From 280, fly to Marshal's Refuge and skin the dinosaurs in the western
-      part of the crater: Diemetradons, Pterrordaxes, Elder Diemetradons and Frenzied
+|cFF33FF99Un'Goro Crater|r - Fly to Marshal's Refuge. From 250, skin Ravasaurs, Ravasaur
+      Runners, Ravasaur Hunters and Venomhide Ravasaurs (level 48-51) in the eastern
+      part of the crater. Venomhide Ravasaurs (level 51) are skinnable from 255.
+NOTE: From 280, switch to the dinosaurs in the western part of the crater instead:
+      Diemetradons, Pterrordaxes, Elder Diemetradons and Frenzied
       Pterrordaxes (level 50-55).
 ------------------------------------------------------------------------------------------------]],
             zones = {

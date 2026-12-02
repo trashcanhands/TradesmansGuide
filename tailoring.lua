@@ -216,7 +216,7 @@ content = {
 "a quest from:",
 "      |cFFFF0000[H]|r |cFF33FF99[Kal'tinzan]|r / |cFF33FF99[Elderwild, Mount Hyjal]|r",
 "Needs Character Level 54 and",
-"6 |cFFFFFFFF[Bolt of Runecloth]|r; requires |cFFFFD700[! Blight No More]|r finished first.",
+"6 |cFFFFFFFF[Bolt of Runecloth]|r; requires |cFFFFD700[! Final Death]|r and |cFFFFD700[! Blight No More]|r finished first.",
 "",
 "|cFFB2FF66Alternative Recipe|r if you can't get the Cuffs pattern: buy |cFF1EFF00[Pattern: Runecloth Shoulders]|r",
 "on the |cFFFFFF00[Auction House]|r instead, and make these two in sequence:",

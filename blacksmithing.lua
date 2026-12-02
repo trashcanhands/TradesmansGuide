@@ -186,7 +186,7 @@ content = {
 "Requires: 204 |cFFFFFFFF[Mithril Bar]|r",
 "NOTE: Armorsmithing or Weaponsmithing needs Blacksmithing 200 and Level 40. It is optional",
 "and can be chosen later.",
-"NOTE: |cFFFFFFFF[Mithril Plate Pants]|r sell for more at the Auction House than",
+"NOTE: |cFFFFFFFF[Mithril Plate Pants]|r sell for more to a vendor than",
 "|cFFFFFFFF[Heavy Mithril Gauntlets]|r, if you'd rather craft for profit along the way.",
 "",
 "[|cFF33FFFF210-215|r]",
