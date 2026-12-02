@@ -226,9 +226,9 @@ ZONE OPTIONS:
             }
         },
         {
-            title = "Smelting to 105 (optional)  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Smelting to 120 (optional)  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
             description = [[------------------------------------------------------------------------------------------------
-With gold to spare, buy ore on the Auction House and smelt it to skip the first 105
+With gold to spare, buy ore on the Auction House and smelt it to skip the first 120
 skill points.
 ------------------------------------------------------------------------------------------------
 [|cFF33FFFF1-65|r]    Buy about 140 |cFFFFFFFF[Copper Ore]|r and smelt 120-140 |cFFFFFFFF[Copper Bar]|r.

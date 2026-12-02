@@ -162,7 +162,7 @@ calls these "herbs," which looks like a copy-paste error.)
 Pristine Leather, Pristine Hide and Pristine Scale can drop while skinning.
 Drop rates and requirements are unknown.
 
-Camping items for Campfires:
+Camping items for Campfires (also confirmed on wow-professions.com's camping guide):
       |cFFFFFFFF[Camp Chair]|r: skill 20, from the trainer
       |cFFFFFFFF[Field Guide]|r: skill 140, drops from |cFF33FF99[Lady Anacondra]|r /
       |cFF33FF99[Wailing Caverns]|r
