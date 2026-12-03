@@ -41,12 +41,12 @@ ZONE OPTIONS:
         { name = "Light Leather" },
       },
       zones = {
-        {name = "The Barrens - Northwatch Hold", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Barrens_NorthwatchHold", aspect = 1.6667}},
-        {name = "The Barrens - Camp Taurajo", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Barrens_CampTaurajo", aspect = 1.6667}},
-        {name = "Darkshore", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Darkshore", aspect = 1.6667}},
-        {name = "Ashenvale", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Ashenvale", aspect = 1.6667}},
-        {name = "Loch Modan", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\LochModan", aspect = 1.6667}},
-        {name = "Silverpine Forest", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\SilverpineForest", aspect = 1.6667}},
+        {name = "The Barrens - Northwatch Hold", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Barrens_NorthwatchHold", aspect = 1.6678}},
+        {name = "The Barrens - Camp Taurajo", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Barrens_CampTaurajo", aspect = 1.6678}},
+        {name = "Darkshore", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Darkshore", aspect = 1.6678}},
+        {name = "Ashenvale", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Ashenvale", aspect = 1.6678}},
+        {name = "Loch Modan", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\LochModan", aspect = 1.6678}},
+        {name = "Silverpine Forest", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\SilverpineForest", aspect = 1.6678}},
       }
     },
     {
@@ -90,12 +90,12 @@ ZONE OPTIONS:
         { name = "Medium Leather" },
       },
       zones = {
-        {name = "Duskwood", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Duskwood", aspect = 1.6667}},
-        {name = "Ashenvale", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Ashenvale_Terrowulf", aspect = 1.6667}},
-        {name = "Hillsbrad Foothills", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\HillsbradFoothills", aspect = 1.6667}},
-        {name = "Wetlands", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Wetlands", aspect = 1.6667}},
-        {name = "Stonetalon Mountains", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\StonetalonMountains", aspect = 1.6667}},
-        {name = "The Barrens", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Barrens_South", aspect = 1.6667}},
+        {name = "Duskwood", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Duskwood", aspect = 1.6678}},
+        {name = "Ashenvale", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Ashenvale_Terrowulf", aspect = 1.6678}},
+        {name = "Hillsbrad Foothills", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\HillsbradFoothills", aspect = 1.6678}},
+        {name = "Wetlands", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Wetlands", aspect = 1.6678}},
+        {name = "Stonetalon Mountains", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\StonetalonMountains", aspect = 1.6678}},
+        {name = "The Barrens", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Barrens_South", aspect = 1.6678}},
       }
     },
     {
@@ -134,11 +134,11 @@ ZONE OPTIONS:
         { name = "Heavy Leather" },
       },
       zones = {
-        {name = "Dustwallow Marsh", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\DustwallowMarsh", aspect = 1.5299}},
-        {name = "Stranglethorn Vale", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\StranglethornVale", aspect = 1.5299}},
-        {name = "Feralas - Yeti Cave", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Feralas_YetiCave", aspect = 1.5299}},
-        {name = "Feralas - Hippogryphs", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Feralas_Hippogryphs", aspect = 1.5299}},
-        {name = "Alterac Mountains", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\AlteracMountains", aspect = 1.5299}},
+        {name = "Dustwallow Marsh", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\DustwallowMarsh", aspect = 1.5306}},
+        {name = "Stranglethorn Vale", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\StranglethornVale", aspect = 1.5306}},
+        {name = "Feralas - Yeti Cave", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Feralas_YetiCave", aspect = 1.5306}},
+        {name = "Feralas - Hippogryphs", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Feralas_Hippogryphs", aspect = 1.5306}},
+        {name = "Alterac Mountains", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\AlteracMountains", aspect = 1.5306}},
       }
     },
     {
@@ -172,10 +172,10 @@ ZONE OPTIONS:
         { name = "Thick Leather" },
       },
       zones = {
-        {name = "Dustwallow Marsh", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\DustwallowMarsh", aspect = 1.5299}},
-        {name = "Un'Goro Crater", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\UngoroCrater", aspect = 1.5299}},
-        {name = "Searing Gorge", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\SearingGorge", aspect = 1.5299}},
-        {name = "Stranglethorn Vale", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\StranglethornVale_Cave", aspect = 1.5299}},
+        {name = "Dustwallow Marsh", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\DustwallowMarsh", aspect = 1.5306}},
+        {name = "Un'Goro Crater", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\UngoroCrater", aspect = 1.5306}},
+        {name = "Searing Gorge", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\SearingGorge", aspect = 1.5306}},
+        {name = "Stranglethorn Vale", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\StranglethornVale_Cave", aspect = 1.5306}},
       }
     },
     {
@@ -211,10 +211,10 @@ ZONE OPTIONS:
         { name = "Rugged Leather" },
       },
       zones = {
-        {name = "Winterspring", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Winterspring", aspect = 1.6667}},
-        {name = "Eastern Plaguelands", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\EasternPlaguelands", aspect = 1.5}},
-        {name = "Un'Goro Crater", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\UngoroCrater_West", aspect = 1.6667}},
-        {name = "Felwood", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Felwood", aspect = 1.6667}},
+        {name = "Winterspring", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Winterspring", aspect = 1.6678}},
+        {name = "Eastern Plaguelands", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\EasternPlaguelands", aspect = 1.4993}},
+        {name = "Un'Goro Crater", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\UngoroCrater_West", aspect = 1.6678}},
+        {name = "Felwood", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\LeatherFarming\\Felwood", aspect = 1.6678}},
       }
     },
   }

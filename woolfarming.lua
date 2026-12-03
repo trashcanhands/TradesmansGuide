@@ -45,12 +45,12 @@ ZONE OPTIONS:
         { name = "Wool Cloth" },
       },
       zones = {
-        {name = "The Barrens", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Barrens_Level21to25", aspect = 1.5}},
-        {name = "Duskwood", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Duskwood", aspect = 1.5}},
-        {name = "Hillsbrad Foothills", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\HillsbradFoothills", aspect = 1.5}},
-        {name = "Wetlands", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Wetlands", aspect = 1.5}},
-        {name = "Stonetalon Mountains", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Stonetalon_Level21to25", aspect = 1.5}},
-        {name = "Ashenvale", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Ashenvale", aspect = 1.5}},
+        {name = "The Barrens", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Barrens_Level21to25", aspect = 1.4993}},
+        {name = "Duskwood", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Duskwood", aspect = 1.4993}},
+        {name = "Hillsbrad Foothills", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\HillsbradFoothills", aspect = 1.4993}},
+        {name = "Wetlands", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Wetlands", aspect = 1.4993}},
+        {name = "Stonetalon Mountains", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Stonetalon_Level21to25", aspect = 1.4993}},
+        {name = "Ashenvale", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Ashenvale", aspect = 1.4993}},
       }
     },
     {
@@ -101,13 +101,13 @@ ZONE OPTIONS:
         { name = "Linen Cloth" },
       },
       zones = {
-        {name = "The Barrens", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Barrens_Level16to20", aspect = 1.5}},
-        {name = "Stonetalon Mountains", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\StonetalonMountains", aspect = 1.5}},
-        {name = "Silverpine Forest", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\SilverpineForest", aspect = 1.5}},
-        {name = "Westfall", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Westfall", aspect = 1.5}},
-        {name = "Redridge Mountains", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\RedridgeMountains", aspect = 1.5}},
-        {name = "Loch Modan", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\LochModan", aspect = 1.5}},
-        {name = "Darkshore", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Darkshore", aspect = 1.5}},
+        {name = "The Barrens", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Barrens_Level16to20", aspect = 1.4993}},
+        {name = "Stonetalon Mountains", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\StonetalonMountains", aspect = 1.4993}},
+        {name = "Silverpine Forest", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\SilverpineForest", aspect = 1.4993}},
+        {name = "Westfall", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Westfall", aspect = 1.4993}},
+        {name = "Redridge Mountains", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\RedridgeMountains", aspect = 1.4993}},
+        {name = "Loch Modan", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\LochModan", aspect = 1.4993}},
+        {name = "Darkshore", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\WoolFarming\\Darkshore", aspect = 1.4993}},
       }
     },
   }

@@ -151,6 +151,18 @@ def encode_blp2(src_path, dst_path, max_mips=True):
     img = Image.open(src_path).convert("RGBA")
     w, h = img.size
 
+    if w not in (512, 1024):
+        print(
+            f"warning: {src_path} is {w}px wide. Every existing single-tile "
+            f"map in this addon is 512 or 1024px wide; other widths have "
+            f"rendered with diagonal tearing in the real WoW client even "
+            f"though they decode cleanly here. Resize the source to 1024 "
+            f"wide (height scaled to match) before encoding unless you've "
+            f"confirmed this client handles other widths fine. "
+            f"See docs/tools/README.md.",
+            file=sys.stderr,
+        )
+
     mips = [img]
     if max_mips:
         cur = img

@@ -61,6 +61,38 @@ screenshots or PNG copies. The shell can't reach the site, so fetch
 them through the browser. Leather and Wool Farming are both current
 with their WebP originals as of 2026-12-03.
 
+**Resize to 1024px wide before encoding.** Every existing single-tile
+map in this addon (Mining, Herbalism, Skinning - check with the
+one-liner below) is exactly 1024px or 512px wide; nothing else
+appears anywhere in the repo. The site's WebP files are not - they
+come down at whatever size wow-professions.com happens to serve
+(750x450, 1022x668, 1002x668, ...). Encoding at that native size
+produces a `.blp` that decodes to a perfectly clean image in
+`blp_decode.py` (so this is easy to miss by checking the decode
+alone) but renders with severe diagonal tearing in the actual WoW
+client - almost certainly a row-pitch assumption in the client's
+texture loader that only holds for power-of-two widths. This is what
+the 2026-12-03 Leather/Wool re-encode shipped with, and what
+Matthew reported as "still warped" after it. Fixed by resizing every
+source image to width=1024 (height scaled to match, `Image.LANCZOS`)
+before calling `encode_blp2`, and updating the corresponding `aspect`
+value in the `.lua` file to the new exact `width/height` (resizing
+preserves the ratio almost exactly, but recompute and round to 4
+decimals rather than assuming it's unchanged).
+
+Check the existing width convention yourself before trusting this
+paragraph on a future map set:
+
+```bash
+python3 -c "
+import struct, glob
+from collections import Counter
+w = Counter()
+for f in glob.glob('Maps/*/*.blp'):
+    w[struct.unpack('<II', open(f,'rb').read()[12:20])[0]] += 1
+print(w)"
+```
+
 ## Usage
 
 Single file:
