@@ -40,11 +40,18 @@ color axis via PCA (power iteration on the 3x3 color covariance
 matrix) and places the two endpoints at the block's min/max color
 projected onto that axis. Same DXT1 format and file size.
 
-Measured against the site's original WebP files on 2026-12-03, the
-gain is very small, not dramatic: mean per-channel error went from
-3.74 to 3.72 on Leather Farming and from 3.71 to 3.68 on Wool
-Farming. Do not expect re-encoding other map sets to look visibly
-different.
+Mean per-channel error against the site's original WebP files barely
+moves (3.74 to 3.72 on Leather Farming, 3.71 to 3.68 on Wool
+Farming), but don't judge the fix by that number: this image set is
+mostly smooth sepia/green gradient, which dominates a mean-error
+figure and barely differs between the old and new endpoint choice
+either way. The actual visible gain is in the text labels and other
+sharp detail - blocky and muddy under the old per-channel min/max
+endpoints, clean under PCA - confirmed by decoding both versions and
+looking at them, not by diffing pixel values. If you're checking a
+future re-encode, decode and view it (or diff it against the
+previous `.blp`, not against the WebP source) rather than trusting
+a mean-error number.
 
 ## Source images
 
