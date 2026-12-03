@@ -38,22 +38,21 @@ wrong-zone mixup, just bad compression.
 The current `blp_encode.py` instead finds each block's principal
 color axis via PCA (power iteration on the 3x3 color covariance
 matrix) and places the two endpoints at the block's min/max color
-projected onto *that* axis, instead of a per-channel box. Same DXT1
-bitstream format, same file size (DXT1 is always a fixed 8
-bytes/block, regardless of how the two endpoint colors are chosen),
-dramatically better fit to each block's actual color variation. All
-13 Wool Farming maps were re-encoded with this version on 2026-12-03
-with no file-size change (5,844,748 bytes total, before and after).
+projected onto that axis. Same DXT1 format and file size.
 
-**Every other map in `Maps/*/` (Mining, Skinning, etc.) was built
-with the older, weaker per-channel-box encoder**, and most likely has
-the same blockiness under close inspection - it just hadn't been
-flagged yet as of 2026-12-03. Leather Farming also still needs
-fresh source PNGs from Matthew before it can get the same re-encode
-(its maps currently have *two* problems: the aspect-ratio bug fixed
-in commit `a009ad5`, which is independent of this, plus likely this
-same compression-quality issue, not yet addressed since no clean
-source images were available for it at the time).
+Measured against the site's original WebP files on 2026-12-03, the
+gain is very small, not dramatic: mean per-channel error went from
+3.74 to 3.72 on Leather Farming and from 3.71 to 3.68 on Wool
+Farming. Do not expect re-encoding other map sets to look visibly
+different.
+
+## Source images
+
+Convert from the original `.webp` files on wow-professions.com
+(`https://www.wow-professions.com/images/forever/`), not from
+screenshots or PNG copies. The shell can't reach the site, so fetch
+them through the browser. Leather and Wool Farming are both current
+with their WebP originals as of 2026-12-03.
 
 ## Usage
 
