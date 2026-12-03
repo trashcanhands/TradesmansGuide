@@ -83,10 +83,16 @@ ZONE OPTIONS (pick one):
       Nightbane Dark Runners (level 26-29). Start at spot 1 on the map, clear the mobs
       outside and inside Roland's Doom, then work the Rotting Orchard until they respawn.
       Duskwood is an Alliance zone; Horde can reach it from Grom'gol.
+|cFF33FF99Thousand Needles|r - If you don't want to travel to the Eastern Kingdoms, the wyverns
+      in the west of Thousand Needles are just as good. Skin Highperch Wyverns, Highperch
+      Consorts and Highperch Patriarchs (level 28-31). Most are level 28-29 and skinnable
+      from 150; there are only a few Patriarchs (31), skinnable from 155. The mobs are
+      spread out but there are always a few around, so you won't run out or wait on respawns.
 ------------------------------------------------------------------------------------------------]],
             zones = {
                 {name = "Hillsbrad Foothills", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\Skinning\\HillsbradFoothills", aspect = 1.6667}},
-                {name = "Duskwood", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\Skinning\\Duskwood", aspect = 1.6667}}
+                {name = "Duskwood", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\Skinning\\Duskwood", aspect = 1.6667}},
+                {name = "Thousand Needles", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\Skinning\\ThousandNeedles", aspect = 2.0}}
             }
         },
         {
