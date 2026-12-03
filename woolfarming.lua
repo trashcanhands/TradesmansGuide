@@ -9,36 +9,36 @@ WoolFarming = {
 Drop rate: Wool Cloth about once every 4 kills, only a little Linen Cloth. A level |cFF33FFFF21|r
 mob drops it as often as a level |cFF33FFFF25|r one, so pick the lowest-level spot you can handle -
 you'll kill faster and farm more cloth per hour.
-For Alliance, the Duskwood skeletons are probably best if you pull them one at a time
+For Alliance, the Duskwood |cFF33FF99skeletons|r are probably best if you pull them one at a time
 (there are casters mixed in). If you can handle pulling several at once, the Wetlands
-gnolls are likely better. For Horde, try the Barrens or Hillsbrad Foothills.
+|cFF33FF99gnolls|r are likely better. For Horde, try the Barrens or Hillsbrad Foothills.
 If you're not yet strong enough for these, use the Level |cFF33FFFF16-20|r spots below instead.
 ------------------------------------------------------------------------------------------------
 ZONE OPTIONS:
 |cFFFF0000[H]|r |cFF33FF99The Barrens - Bael Modan|r
-      Bael'dun Excavators, Bael'dun Foremen and others at the dig site. The ones up
+      |cFF33FF99Bael'dun Excavators|r, |cFF33FF99Bael'dun Foremen|r and others at the dig site. The ones up
       on the hill are higher level - if you're lower level, stick to the excavation
       site below.
       Mob level: |cFF33FFFF21-23|r, up to |cFF33FFFF25|r on the hill
 
 |cFF66B2FF[A]|r |cFF33FF99Duskwood - Tranquil Gardens Cemetery|r
-      Skeletons, best pulled one at a time since casters are mixed in among them.
+      |cFF33FF99Skeletons|r, best pulled one at a time since casters are mixed in among them.
 
 |cFFFF0000[H]|r |cFF33FF99Hillsbrad Foothills|r
-      [1] Syndicate at Durnholde Keep. [2] Humans at the Hillsbrad Fields (Horde
+      [1] |cFF33FF99Syndicate|r at Durnholde Keep. [2] |cFF33FF99Humans|r at the Hillsbrad Fields (Horde
       only, level |cFF33FFFF22-26|r).
       Mob level: |cFF33FFFF20-22|r
 
 |cFF33FF99Wetlands|r - the river northeast of Dun Algaz
-      Mosshide gnolls. Good if you can handle pulling several mobs at once.
+      |cFF33FF99Mosshide gnolls|r. Good if you can handle pulling several mobs at once.
       Mob level: |cFF33FFFF20-22|r
 
 |cFF33FF99Stonetalon Mountains|r - north of the Charred Vale
-      Bloodfury harpies.
+      |cFF33FF99Bloodfury harpies|r.
       Mob level: |cFF33FFFF23-25|r
 
 |cFF33FF99Ashenvale|r - north of Astranaar
-      Thistlefur camps at Thistlefur Village and the entrance of their cave (the
+      |cFF33FF99Thistlefur|r camps at Thistlefur Village and the entrance of their cave (the
       cave entrance itself isn't marked on the in-game map).
       Mob level: |cFF33FFFF23-24|r]],
       materials = {
@@ -64,9 +64,9 @@ map, they aren't ranked best to worst.
 ------------------------------------------------------------------------------------------------
 ZONE OPTIONS:
 |cFFFF0000[H]|r |cFF33FF99The Barrens|r
-      [1] Witchwing harpies in the hills northwest of the Crossroads - go deeper
+      [1] |cFF33FF99Witchwing harpies|r in the hills northwest of the Crossroads - go deeper
       into the camp, the ones on the east side don't drop Wool Cloth.
-      [2] Venture Co. mobs northeast of the Sludge Fen, up by the mine - the ones
+      [2] |cFF33FF99Venture Co. mobs|r northeast of the Sludge Fen, up by the mine - the ones
       around the water don't drop Wool Cloth.
       Mob level: |cFF33FFFF16-18|r
 
@@ -74,12 +74,12 @@ ZONE OPTIONS:
       The cave entrance.
 
 |cFFFF0000[H]|r |cFF33FF99Silverpine Forest - Fenris Isle|r
-      Rot Hide gnolls.
+      |cFF33FF99Rot Hide gnolls|r.
       Mob level: |cFF33FFFF16-19|r
 
 |cFF66B2FF[A]|r |cFF33FF99Westfall|r
-      [1] Riverpaw gnoll camp south of Sentinel Hill.
-      [2] Defias on the hills south of Moonbrook.
+      [1] |cFF33FF99Riverpaw gnoll|r camp south of Sentinel Hill.
+      [2] |cFF33FF99Defias|r on the hills south of Moonbrook.
       Mob level: |cFF33FFFF16-19|r / |cFF33FFFF16-18|r
 
 |cFF66B2FF[A]|r |cFF33FF99Redridge Mountains|r
@@ -88,13 +88,13 @@ ZONE OPTIONS:
       Mob level: |cFF33FFFF14-17|r / |cFF33FFFF17-19|r
 
 |cFF66B2FF[A]|r |cFF33FF99Loch Modan - Ironband's Excavation Site|r
-      Troggs.
+      |cFF33FF99Troggs|r.
       Mob level: |cFF33FFFF17-20|r
 
 |cFF66B2FF[A]|r |cFF33FF99Darkshore|r
-      [1] Dark Strand cultists south of the Ruins of Mathystra.
-      [2] Furbolgs northeast of Bashal'Aran.
-      [3] Furbolgs and [4] Twilight cultists, both south of the Grove of the Ancients.
+      [1] |cFF33FF99Dark Strand cultists|r south of the Ruins of Mathystra.
+      [2] |cFF33FF99Furbolgs|r northeast of Bashal'Aran.
+      [3] |cFF33FF99Furbolgs|r and [4] |cFF33FF99Twilight cultists|r, both south of the Grove of the Ancients.
       Mob level: |cFF33FFFF16-17|r to |cFF33FFFF16-20|r]],
       materials = {
         { name = "Wool Cloth" },
