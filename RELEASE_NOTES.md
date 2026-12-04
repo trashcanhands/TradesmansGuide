@@ -1,0 +1,1 @@
+Changelog posted on Curseforge.

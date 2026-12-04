@@ -20,3 +20,5 @@ jobs:
 
             - name: Build and upload with the BigWigs packager
               uses: BigWigsMods/packager@v2
+              with:
+                  args: -n ":TradesmansGuide.{project-version}-Forever"
