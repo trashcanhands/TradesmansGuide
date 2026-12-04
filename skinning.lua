@@ -121,8 +121,7 @@ ZONE:
       Runners, Ravasaur Hunters and Venomhide Ravasaurs (level 48-51) in the eastern
       part of the crater. Venomhide Ravasaurs (level 51) are skinnable from 255.
 NOTE: From 280, switch to the dinosaurs in the western part of the crater instead:
-      Diemetradons, Pterrordaxes, Elder Diemetradons and Frenzied
-      Pterrordaxes (level 50-55).
+      Elder Diemetradons and Frenzied Pterrordaxes (level 52-55).
 ------------------------------------------------------------------------------------------------]],
             zones = {
                 {name = "Un'Goro Crater", map = {path = "Interface\\AddOns\\TradeGuide\\Maps\\Skinning\\UnGoroCrater", aspect = 1.6667}}

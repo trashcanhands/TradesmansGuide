@@ -122,6 +122,7 @@ FirstAid = {
 "NOTE: Also pick up |cFF1EFF00[Expert First Aid - Under Wraps]|r (raises the skill cap to 225),",
 "|cFF1EFF00[Manual: Heavy Silk Bandage]|r, and |cFF1EFF00[Manual: Mageweave Bandage]|r while you're here.",
 "Also sold on the |cFFFFFF00[Auction House]|r.",
+"NOTE: Expert First Aid - Under Wraps also requires First Aid 125.",
 "      |cFFFF0000[H]|r |cFF33FF99[Balai Lok'Wein]|r / |cFF33FF99[Brackenwall Village, Dustwallow Marsh]|r",
 "      |cFF66B2FF[A]|r |cFF33FF99[Deneb Walker]|r / |cFF33FF99[Stromgarde Keep, Arathi Highlands]|r",
 "",

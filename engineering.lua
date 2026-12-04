@@ -32,6 +32,8 @@ content = {
 "Mulgore has no local vendor - buy from",
 "|cFFFF0000[H]|r |cFF33FF99[Thund]|r / |cFF33FF99[Orgrimmar, Durotar]|r instead.",
 "NOTE: Pair with Mining to save gold on materials.",
+"NOTE: Gnomes don't get +15 Engineering skill in Forever, so they level Engineering the",
+"same way as everyone else.",
 "",
 "------------------------------------------------------------------------------------------------",
 "LEVELING ENGINEERING",
