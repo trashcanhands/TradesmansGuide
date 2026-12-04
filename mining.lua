@@ -310,7 +310,7 @@ do not teach any smelting recipes.
 
 New Ore:
 |cFFFFFFFF[Heavy Thorium Ore]|r comes from |cFF1EFF00[Heavy Thorium Vein]|r, a rare spawn
-in Mount Hyjal.
+in Mount Hyjal. It looks like a Rich Thorium Vein with green fel smoke around it.
 
 Scarce Materials:
 |cFFFFFFFF[Pyrite]|r (from Copper/Tin/Silver/Iron veins), |cFFFFFFFF[Bauxite]|r (from Mithril veins),
@@ -323,19 +323,25 @@ Gorge, Alterac Valley, Arathi Basin, Blackrock Depths, Blackrock Spire, and
 Molten Core.
 
 New Bars:
+Both smelting recipes are learned from any Mining trainer. The new bars are mainly used
+in Blacksmithing, with some Engineering recipes too.
 |cFFFFFFFF[Heavy Thorium Bar]|r: smelted from Heavy Thorium Ore at a Molten Foundry,
-skill 300.
+skill 300. The only known Molten Foundry is the Mining camp item.
 |cFFFFFFFF[Azerothium Bar]|r: smelted from 2x Pitchblende and 1x Coal at a Forge, skill 275.
 NOTE: Alchemists can transmute Heavy Thorium Bar into the existing Legionite Bar.
 
 Other new spawns: Poor Copper Veins in the starting areas; Chunks of Amber
-on Teldrassil. Both yield Copper Ore but only grant skill points up to 20.
+on Teldrassil, so Night Elves can mine at home. Both yield
+Copper Ore but only grant skill points up to 20.
 
-Camping items for Campfires:
-      |cFFFFFFFF[Lodestone]|r: skill 20, from the trainer
-      |cFFFFFFFF[Rock Garden]|r: skill 140, blueprint dropped by |cFF33FF99[Relic Guardian]|r /
+Camping items, placed next to a Campfire:
+      |cFFFFFFFF[Lodestone]|r: skill 20, from the trainer. Melee Attack Power for you and
+      players sitting nearby; does not stack with Blessing of Might
+      |cFFFFFFFF[Rock Garden]|r: skill 140. Spawns a common mining node now and then and
+      gives the Lodestone buff. Blueprint dropped by |cFF33FF99[Relic Guardian]|r /
       |cFF33FF99[Excavation Site, Wetlands]|r
-      |cFFFFFFFF[Molten Foundry]|r: skill 300, blueprint dropped by |cFF33FF99[Ambassador Flamelash]|r /
+      |cFFFFFFFF[Molten Foundry]|r: skill 300. Needed to smelt Heavy Thorium and gives the
+      Lodestone buff. Blueprint dropped by |cFF33FF99[Ambassador Flamelash]|r /
       |cFF33FF99[Blackrock Depths]|r (also in camping.lua)
 ------------------------------------------------------------------------------------------------]]
         }

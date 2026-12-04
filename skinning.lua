@@ -78,7 +78,7 @@ ZONE OPTIONS (pick one):
       are skinnable yet.
 |cFF33FF99Hillsbrad Foothills|r [160-225] - Foothill Caverns, on the Alterac border. Skin Cave
       Yetis and Ferocious Yetis (level 30-32). They respawn fast, so you can stay inside
-      the cave. Horde come from Tarren Mill, Alliance from Southshore.
+      the cave.
 |cFF33FF99Duskwood|r - The Rotting Orchard. Skin Nightbane Worgen, Nightbane Shadow Weavers and
       Nightbane Dark Runners (level 26-29). Start at spot 1 on the map, clear the mobs
       outside and inside Roland's Doom, then work the Rotting Orchard until they respawn.
@@ -101,7 +101,6 @@ ZONE OPTIONS (pick one):
 ZONE:
 |cFF33FF99Feralas|r - Mount up and go to the yeti cave at Feral Scar Vale in southern Feralas.
       Skin Feral Scar Yetis, Enraged Feral Scars and Hulking Feral Scars (level 43-46).
-      Horde come from Camp Mojache, Alliance from Feathermoon Stronghold.
 NOTE: Hulking Feral Scars (level 46) aren't skinnable until skill 230; farm the
       level 43-45 mobs until then.
 NOTE: When the cave empties out, skin the Frayfeather hippogryphs south of the cave
