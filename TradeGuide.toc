@@ -23,6 +23,7 @@ herbalism.lua
 mining.lua
 skinning.lua
 woolfarming.lua
+silkfarming.lua
 leatherfarming.lua
 
 ItemIcons.lua

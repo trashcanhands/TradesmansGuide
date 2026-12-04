@@ -1676,6 +1676,7 @@ local herbalismGuide = NewGatheringGuide("Herbalism", { mapHeight = 355 })
 local miningGuide = NewGatheringGuide("Mining", { mapHeight = 355 })
 local skinningGuide = NewGatheringGuide("Skinning", { mapHeight = 355 })
 local woolFarmingGuide = NewGatheringGuide("WoolFarming", { mapHeight = 355 })
+local silkFarmingGuide = NewGatheringGuide("SilkFarming", { mapHeight = 355 })
 local leatherFarmingGuide = NewGatheringGuide("LeatherFarming", { mapHeight = 355 })
 
 local SETS = {
@@ -1684,7 +1685,7 @@ local SETS = {
         tabName = "ForeverTabButton",
         tip = "Guides sourced specifically for Forever",
         gathering = { "Herbalism", "Mining", "Skinning" },
-        farming = { { "WoolFarming", "Wool Farming" }, { "LeatherFarming", "Leather Farming" } },
+        farming = { { "WoolFarming", "Wool Farming" }, { "SilkFarming", "Silk Farming" }, { "LeatherFarming", "Leather Farming" } },
         crafting = {
             { "Alchemy", "Alchemy" },
             { "Blacksmithing", "Blacksmithing" },
@@ -2363,7 +2364,7 @@ local function ShowCraftProfession(globalName)
 end
 
 local gatherActions = {}
-for name, guide in pairs({ Herbalism = herbalismGuide, Mining = miningGuide, Skinning = skinningGuide, WoolFarming = woolFarmingGuide, LeatherFarming = leatherFarmingGuide }) do
+for name, guide in pairs({ Herbalism = herbalismGuide, Mining = miningGuide, Skinning = skinningGuide, WoolFarming = woolFarmingGuide, SilkFarming = silkFarmingGuide, LeatherFarming = leatherFarmingGuide }) do
     gatherActions[name] = function()
         craftTabBar:Hide()
         guide.display()
@@ -2553,7 +2554,7 @@ local HUB_CONTENT = {
     "----------------------------------------------------------------------------------------------",
     "FARMING",
     "----------------------------------------------------------------------------------------------",
-    "|cFF1EFF00Wool Farming|r, |cFF1EFF00Leather Farming|r",
+    "|cFF1EFF00Wool Farming|r, |cFF1EFF00Silk Farming|r, |cFF1EFF00Leather Farming|r",
     "",
     "----------------------------------------------------------------------------------------------",
     "CAMPING & REPUTATION",
