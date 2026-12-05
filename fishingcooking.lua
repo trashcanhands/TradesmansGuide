@@ -215,6 +215,7 @@ FishingCooking = {
 "      Fishing 125; 1g; Raises Cap [150] > [225])",
 "WHERE:",
 "      |cFFFFD700[N]|r |cFF33FF99[Old Man Heming]|r / |cFF33FF99[Booty Bay, Stranglethorn Vale]|r",
+"TRAIN:",
 "ACQUIRE:",
 "      |cFF1EFF00[Expert Cookbook]|r (Cooking 125; Raises Cap [150] > [225])",
 "WHERE:",

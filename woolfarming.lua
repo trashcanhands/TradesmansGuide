@@ -23,6 +23,7 @@ ZONE OPTIONS:
 
 |cFF66B2FF[A]|r |cFF33FF99Duskwood - Tranquil Gardens Cemetery|r
       |cFF33FF99Skeletons|r, best pulled one at a time since casters are mixed in among them.
+      Mob level: |cFF33FFFF21-23|r
 
 |cFFFF0000[H]|r |cFF33FF99Hillsbrad Foothills|r
       [1] |cFF33FF99Syndicate|r at Durnholde Keep. [2] |cFF33FF99Humans|r at the Hillsbrad Fields (Horde
@@ -64,14 +65,18 @@ map, they aren't ranked best to worst.
 ------------------------------------------------------------------------------------------------
 ZONE OPTIONS:
 |cFFFF0000[H]|r |cFF33FF99The Barrens|r
-      [1] |cFF33FF99Witchwing harpies|r in the hills northwest of the Crossroads - go deeper
-      into the camp, the ones on the east side don't drop Wool Cloth.
+      [1] |cFF33FF99Witchwing Slayers|r and |cFF33FF99Witchwing Windcallers|r in the hills
+      northwest of the Crossroads - go deeper into the camp; the |cFF33FF99Witchwing Harpies|r
+      on the east side of the camp don't drop Wool Cloth.
       [2] |cFF33FF99Venture Co. mobs|r northeast of the Sludge Fen, up by the mine - the ones
       around the water don't drop Wool Cloth.
       Mob level: |cFF33FFFF16-18|r
 
 |cFFFF0000[H]|r |cFF33FF99Stonetalon Mountains - Boulderslide Ravine|r
-      The cave entrance.
+      |cFF33FF99Gogger Rock Keepers|r, |cFF33FF99Geomancers|r and |cFF33FF99Stonepounders|r at the cave
+      entrance. Respawns are fast and the area is tight, so it's dangerous unless you're
+      several levels higher.
+      Mob level: |cFF33FFFF16-18|r
 
 |cFFFF0000[H]|r |cFF33FF99Silverpine Forest - Fenris Isle|r
       |cFF33FF99Rot Hide gnolls|r.

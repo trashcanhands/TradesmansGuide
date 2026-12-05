@@ -167,12 +167,13 @@ Pristine Leather, Pristine Hide and Pristine Scale can drop while skinning.
 Drop rates and requirements are unknown.
 
 Camping items for Campfires (also confirmed on wow-professions.com's camping guide):
-      |cFFFFFFFF[Camp Chair]|r: skill 20, from the trainer
+      |cFFFFFFFF[Camp Chair]|r: skill 20, from the trainer. +2% crit chance, doesn't
+      stack with Moonkin Aura.
       |cFFFFFFFF[Field Guide]|r: skill 140, drops from |cFF33FF99[Lady Anacondra]|r /
-      |cFF33FF99[Wailing Caverns]|r
+      |cFF33FF99[Wailing Caverns]|r. Book that teaches anyone Track Beasts.
       |cFFFFFFFF[Trapper's Workbench]|r: skill 300, Blueprint dropped by
       |cFF33FF99[The Beast]|r / |cFF33FF99[Upper Blackrock Spire]|r and
-      |cFF33FF99[Houndmaster Loksey]|r / |cFF33FF99[Scarlet Monastery]|r
+      |cFF33FF99[Houndmaster Loksey]|r / |cFF33FF99[Scarlet Monastery]|r. Workbench with 1 trap.
 
 Skinning Legacy Perks:
 |cFF1EFF00[Bountiful Harvest]|r (5 ranks): +20% Scarce materials from
