@@ -291,12 +291,13 @@ but does not say which three.
 Herb Seeds (found while picking herbs; plant in a Greenhouse or combine in
 a Seed Hybridizer): Commonplace, Uncommon, Unusual, Scarce.
 
-Camping items for Campfires:
-      |cFFFFFFFF[Incense Candle]|r: skill 20, from the trainer
+Camping items for Campfires (also confirmed on wow-professions.com's camping guide):
+      |cFFFFFFFF[Incense Candle]|r: skill 20, from the trainer. Intellect buff, doesn't
+      stack with Arcane Intellect.
       |cFFFFFFFF[Greenhouse]|r: skill 140, blueprint dropped by |cFF33FF99[Shadetooth]|r /
-      |cFF33FF99[Excavation Site, Wetlands]|r
+      |cFF33FF99[Excavation Site, Wetlands]|r. Grows herbs from seeds you plant.
       |cFFFFFFFF[Seed Hybridizer]|r: skill 300, blueprint dropped by |cFF33FF99[Tendris Warpwood]|r /
-      |cFF33FF99[Dire Maul]|r
+      |cFF33FF99[Dire Maul]|r. Multiplies seeds or combines them into rarer ones.
 ------------------------------------------------------------------------------------------------]]
         }
     }
