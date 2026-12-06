@@ -30,7 +30,7 @@ content = {
 "Exceptions: Dun Morogh trainers buy from |cFF33FF99[Thrawn Boltar]|r / |cFF33FF99[Kharanos, Dun Morogh]|r;",
 "Zephras Isle trainers buy from |cFF33FF99[Aedi Thriceforged]|r / |cFF33FF99[Shen'dar Village, Zephras Isle]|r;",
 "Mulgore has no local vendor - buy from",
-"|cFFFF0000[H]|r |cFF33FF99[Thund]|r / |cFF33FF99[Orgrimmar, Durotar]|r instead.",
+"Thund in Orgrimmar, Durotar instead.",
 "NOTE: Pair with Mining to save gold on materials.",
 "NOTE: Gnomes don't get +15 Engineering skill in Forever, so they level Engineering the",
 "same way as everyone else.",
