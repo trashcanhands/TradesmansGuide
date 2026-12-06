@@ -18,7 +18,7 @@ Cooking = {
 "",
 "CAMPFIRE: In Forever the campfire is a craftable item. You learn the Basic Campfire Kit",
 "automatically with Cooking, then place a kit from your bags. Crafting the kit needs 1 Simple",
-"Wood plus a Flint and Steel (a reusable tool you must have in your bags, not consumed) -",
+"Wood plus a Flint and Tinder (a reusable tool you must have in your bags, not consumed) -",
 "both are sold by trade and general goods vendors in most towns. Other players can add",
 "camp items to your fire; see wow-professions.com's Camping guide.",
 "",
