@@ -329,6 +329,7 @@ FishingCooking = {
 "Requires character level 35 and Cooking 225.",
 "",
 "1. Fly to |cFF33FF99[Gadgetzan, Tanaris]|r; pick up |cFFFFD700[! Clamlette Surprise]|r from Dirge Quikcleave",
+"      If high-level and you don't see it, turn on low-level quests in your quest log options.",
 "      Reward: Artisan Cooking. Gather:",
 "      12 |cFFFFFFFF[Giant Egg]|r (dropped by Rocs, Fire Rocs, or Searing Rocs in Tanaris)",
 "      10 |cFFFFFFFF[Zesty Clam Meat]|r (from Big-mouth Clams, dropped by Steeljaw Snappers/Surf Gliders)",
@@ -400,7 +401,7 @@ FishingCooking = {
       },
     },
     {
-      title = "|cFF1EFF00[Expert Fishing: The Bass And You]|r",
+      title = "|cFF1EFF00[Expert Fishing - The Bass and You]|r",
       req = "Cost: 1g",
       chips = {
         { color = "FFD700", name = "Old Man Heming", loc = "Booty Bay, Stranglethorn Vale" },

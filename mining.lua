@@ -314,7 +314,7 @@ in Mount Hyjal. It looks like a Rich Thorium Vein with green fel smoke around it
 
 Scarce Materials:
 |cFFFFFFFF[Pyrite]|r (from Copper/Tin/Silver/Iron veins), |cFFFFFFFF[Bauxite]|r (from Mithril veins),
-and |cFFFFFFFF[Pitchblende]|r (from Thorium/Truesilver veins) - a chance to get one while mining
+and |cFFFFFFFF[Pitchblende]|r (from Thorium/Truesilver veins and the Heavy Thorium Vein) - a chance to get one while mining
 the listed veins, rather than being mined directly.
 
 Pitchblende can also be mined directly from |cFF1EFF00[Dark Iron Deposit]|r nodes (not a

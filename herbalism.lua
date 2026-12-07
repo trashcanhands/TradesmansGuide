@@ -267,7 +267,9 @@ Artisan 5g. No character level is required for any rank.
       break the walls and talk to him.
 |cFFFFFFFF[Apothecary Gloves]|r +2, from the quest |cFF1EFF00[Serpentbloom]|r, given by:
       |cFFFF0000[H]|r |cFF33FF99[Apothecary Zamah]|r / |cFF33FF99[Thunder Bluff]|r
-NOTE: the herbs Serpentbloom requires are picked up in Wailing Caverns.]],
+NOTE: the herbs Serpentbloom requires are picked up in Wailing Caverns.
+|cFFFFFFFF[Grimm's Packing Gloves]|r +4, dropped by |cFF33FF99[Ezra Grimm]|r / |cFF33FF99[Stratholme]|r,
+      requires Character Level 54.]],
         },
         {
             title = "Forever Additions  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
@@ -295,9 +297,11 @@ Camping items for Campfires (also confirmed on wow-professions.com's camping gui
       |cFFFFFFFF[Incense Candle]|r: skill 20, from the trainer. Intellect buff, doesn't
       stack with Arcane Intellect.
       |cFFFFFFFF[Greenhouse]|r: skill 140, blueprint dropped by |cFF33FF99[Shadetooth]|r /
-      |cFF33FF99[Excavation Site, Wetlands]|r. Grows herbs from seeds you plant.
+      |cFF33FF99[Excavation Site, Wetlands]|r. Grows herbs from seeds you plant and gives
+      the Incense Candle buff.
       |cFFFFFFFF[Seed Hybridizer]|r: skill 300, blueprint dropped by |cFF33FF99[Tendris Warpwood]|r /
-      |cFF33FF99[Dire Maul]|r. Multiplies seeds or combines them into rarer ones.
+      |cFF33FF99[Dire Maul]|r. Multiplies seeds or combines them into rarer ones and gives
+      the Incense Candle buff.
 ------------------------------------------------------------------------------------------------]]
         }
     }
