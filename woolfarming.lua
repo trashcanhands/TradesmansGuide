@@ -22,25 +22,29 @@ ZONE OPTIONS:
       Mob level: |cFF33FFFF21-23|r, up to |cFF33FFFF25|r on the hill
 
 |cFF66B2FF[A]|r |cFF33FF99Duskwood - Tranquil Gardens Cemetery|r
-      |cFF33FF99Skeletons|r, best pulled one at a time since casters are mixed in among them.
+      |cFF33FF99Skeletal Warriors|r and |cFF33FF99Skeletal Mages|r, best pulled one at a time since
+      casters are mixed in among them.
       Mob level: |cFF33FFFF21-23|r
 
 |cFFFF0000[H]|r |cFF33FF99Hillsbrad Foothills|r
-      [1] |cFF33FF99Syndicate|r at Durnholde Keep. [2] |cFF33FF99Humans|r at the Hillsbrad Fields (Horde
-      only, level |cFF33FFFF22-26|r).
+      [1] |cFF33FF99Syndicate Watchmen|r, |cFF33FF99Shadow Mages|r, and Rogues at Durnholde Keep.
+      [2] |cFF33FF99Hillsbrad Farmhands|r, |cFF33FF99Hillsbrad Farmers|r, and others at the Hillsbrad
+      Fields (Horde only, level |cFF33FFFF22-26|r).
       Mob level: |cFF33FFFF20-22|r
 
 |cFF33FF99Wetlands|r - the river northeast of Dun Algaz
-      |cFF33FF99Mosshide gnolls|r. Good if you can handle pulling several mobs at once.
+      |cFF33FF99Mosshide Gnolls|r and |cFF33FF99Mosshide Mongrels|r. Good if you can handle pulling
+      several mobs at once.
       Mob level: |cFF33FFFF20-22|r
 
 |cFF33FF99Stonetalon Mountains|r - north of the Charred Vale
-      |cFF33FF99Bloodfury harpies|r.
+      |cFF33FF99Bloodfury Windcallers|r, |cFF33FF99Bloodfury Harpies|r, and |cFF33FF99Bloodfury Ambushers|r.
       Mob level: |cFF33FFFF23-25|r
 
 |cFF33FF99Ashenvale|r - north of Astranaar
-      |cFF33FF99Thistlefur|r camps at Thistlefur Village and the entrance of their cave (the
-      cave entrance itself isn't marked on the in-game map).
+      |cFF33FF99Thistlefur Avengers|r, |cFF33FF99Thistlefur Shamans|r, and others at Thistlefur Village
+      and the entrance of their cave (the cave entrance itself isn't marked on the
+      in-game map).
       Mob level: |cFF33FFFF23-24|r]],
       materials = {
         { name = "Wool Cloth" },
@@ -68,8 +72,8 @@ ZONE OPTIONS:
       [1] |cFF33FF99Witchwing Slayers|r and |cFF33FF99Witchwing Windcallers|r in the hills
       northwest of the Crossroads - go deeper into the camp; the |cFF33FF99Witchwing Harpies|r
       on the east side of the camp don't drop Wool Cloth.
-      [2] |cFF33FF99Venture Co. mobs|r northeast of the Sludge Fen, up by the mine - the ones
-      around the water don't drop Wool Cloth.
+      [2] |cFF33FF99Venture Co. Enforcers|r and |cFF33FF99Overseers|r northeast of the Sludge Fen, up
+      by the mine - the ones around the water don't drop Wool Cloth.
       Mob level: |cFF33FFFF16-18|r
 
 |cFFFF0000[H]|r |cFF33FF99Stonetalon Mountains - Boulderslide Ravine|r
@@ -79,27 +83,29 @@ ZONE OPTIONS:
       Mob level: |cFF33FFFF16-18|r
 
 |cFFFF0000[H]|r |cFF33FF99Silverpine Forest - Fenris Isle|r
-      |cFF33FF99Rot Hide gnolls|r.
+      |cFF33FF99Rot Hide Brutes|r, |cFF33FF99Plague Weavers|r, and others.
       Mob level: |cFF33FFFF16-19|r
 
 |cFF66B2FF[A]|r |cFF33FF99Westfall|r
-      [1] |cFF33FF99Riverpaw gnoll|r camp south of Sentinel Hill.
-      [2] |cFF33FF99Defias|r on the hills south of Moonbrook.
+      [1] |cFF33FF99Riverpaw Taskmasters|r and |cFF33FF99Bandits|r south of Sentinel Hill, in packs
+      of 3-5.
+      [2] |cFF33FF99Defias Highwaymen|r and |cFF33FF99Knuckledusters|r on the hills south of Moonbrook.
       Mob level: |cFF33FFFF16-19|r / |cFF33FFFF16-18|r
 
 |cFF66B2FF[A]|r |cFF33FF99Redridge Mountains|r
-      [1] Two gnoll camps in the south and southwest.
-      [2] Gnoll camp north of Lakeshire.
+      [1] |cFF33FF99Redridge Poachers|r and |cFF33FF99Mongrels|r, two camps in the south and southwest.
+      [2] |cFF33FF99Redridge Brutes|r and |cFF33FF99Mystics|r, camp north of Lakeshire.
       Mob level: |cFF33FFFF14-17|r / |cFF33FFFF17-19|r
 
 |cFF66B2FF[A]|r |cFF33FF99Loch Modan - Ironband's Excavation Site|r
-      |cFF33FF99Troggs|r.
+      |cFF33FF99Stonesplinter Diggers|r, |cFF33FF99Geomancers|r, and others.
       Mob level: |cFF33FFFF17-20|r
 
 |cFF66B2FF[A]|r |cFF33FF99Darkshore|r
-      [1] |cFF33FF99Dark Strand cultists|r south of the Ruins of Mathystra.
-      [2] |cFF33FF99Furbolgs|r northeast of Bashal'Aran.
-      [3] |cFF33FF99Furbolgs|r and [4] |cFF33FF99Twilight cultists|r, both south of the Grove of the Ancients.
+      [1] |cFF33FF99Dark Strand Fanatics|r south of the Ruins of Mathystra.
+      [2] |cFF33FF99Blackwood Warriors|r and |cFF33FF99Totemics|r northeast of Bashal'Aran.
+      [3] |cFF33FF99Blackwood Ursas|r and |cFF33FF99Shamans|r and [4] |cFF33FF99Twilight Thugs|r and
+      |cFF33FF99Disciples|r, both south of the Grove of the Ancients.
       Mob level: |cFF33FFFF16-17|r to |cFF33FFFF16-20|r]],
       materials = {
         { name = "Wool Cloth" },

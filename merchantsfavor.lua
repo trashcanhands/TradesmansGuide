@@ -133,6 +133,8 @@ MerchantsFavor = {
 "------------------------------------------------------------------------------------------------",
 "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
 "Costs are in Merchant's Favor. The number in brackets is the profession skill needed.",
+"NOTE: The armor and weapons you craft from these recipes bind on pickup, so you can",
+"only make them for yourself.",
 "------------------------------------------------------------------------------------------------",
 "ALCHEMY - 28 recipes",
 "WHERE:",
