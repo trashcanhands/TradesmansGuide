@@ -290,6 +290,9 @@ NOTE: the site states three of these six are "Scarce" materials - a chance
 to get one while picking other herbs, rather than being picked directly -
 but does not say which three.
 
+Quality of Life: the starting areas now have Wilted Peacebloom and Stunted
+Silverleaf, so you can start picking herbs right away.
+
 Herb Seeds (found while picking herbs; plant in a Greenhouse or combine in
 a Seed Hybridizer): Commonplace, Uncommon, Unusual, Scarce.
 

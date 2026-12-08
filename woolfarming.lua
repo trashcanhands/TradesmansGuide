@@ -104,8 +104,10 @@ ZONE OPTIONS:
 |cFF66B2FF[A]|r |cFF33FF99Darkshore|r
       [1] |cFF33FF99Dark Strand Fanatics|r south of the Ruins of Mathystra.
       [2] |cFF33FF99Blackwood Warriors|r and |cFF33FF99Totemics|r northeast of Bashal'Aran.
-      [3] |cFF33FF99Blackwood Ursas|r and |cFF33FF99Shamans|r and [4] |cFF33FF99Twilight Thugs|r and
-      |cFF33FF99Disciples|r, both south of the Grove of the Ancients.
+      [3] |cFF33FF99Blackwood Ursas|r and |cFF33FF99Shamans|r east of the road, south of the
+      Grove of the Ancients. The Shamans drop a healing totem you'll need to destroy.
+      [4] |cFF33FF99Twilight Thugs|r and |cFF33FF99Disciples|r west of the road, also south of
+      the Grove of the Ancients. The Disciples heal and can be annoying without an interrupt.
       Mob level: |cFF33FFFF16-17|r to |cFF33FFFF16-20|r]],
       materials = {
         { name = "Wool Cloth" },

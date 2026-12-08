@@ -210,7 +210,8 @@ ZONE OPTIONS:
       with weak gear unless you have stealth; experienced players can usually get through.
 |cFF33FF99Winterspring|r - The cave is manageable for most classes, but the gorge has many
       elites and it is hard to farm without dying. The site advises most players
-      against this zone.
+      against this zone. Hunters can use Feign Death to get through; other classes can
+      first do the repeatable |cFFFFD700[! Shroud of the Winter Wilds]|r quest in Everlook.
 |cFF33FF99Burning Steppes|r - The two red-circled caves are full of level 50 mobs; lower-level
       players may want to skip them.
 ------------------------------------------------------------------------------------------------]],
