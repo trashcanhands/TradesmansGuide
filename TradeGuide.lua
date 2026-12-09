@@ -79,7 +79,7 @@ craftTabBarEdge:SetHeight(2)
 craftTabBarEdge:SetPoint("BOTTOMLEFT", craftTabBar, "BOTTOMLEFT", 0, 0)
 craftTabBarEdge:SetPoint("BOTTOMRIGHT", craftTabBar, "BOTTOMRIGHT", 0, 0)
 
-local CRAFT_TABS = { "Overview", "Leveling", "Trainers", "Vendors" }
+local CRAFT_TABS = { "Overview", "Leveling", "Trainers", "Vendors", "Notes" }
 local craftTabButtons = {}
 for idx, label in ipairs(CRAFT_TABS) do
     local btn = CreateFrame("Button", nil, craftTabBar, "UIPanelButtonTemplate")
@@ -465,6 +465,28 @@ local function ComputeCraftStructure(contentTable)
         end
     end
 
+    for _, b in ipairs(bannerStarts) do
+        local tb = trainerBlockFor[b]
+        if tb then
+            local blocks = { { trainIdx = tb.trainIdx, closeIdx = tb.closeIdx } }
+            local s = tb.startIdx
+            while s >= 1 and IsSeparatorLine(contentTable[s]) do
+                local j = s - 1
+                while j >= 1 and contentTable[j] ~= "TRAIN:" and not IsSeparatorLine(contentTable[j]) do
+                    j = j - 1
+                end
+                if j >= 2 and contentTable[j] == "TRAIN:" and IsSeparatorLine(contentTable[j - 1]) then
+                    table.insert(blocks, 1, { trainIdx = j, closeIdx = s })
+                    s = j - 1
+                else
+                    break
+                end
+            end
+            tb.blocks = blocks
+            tb.startIdx = s
+        end
+    end
+
     local overviewEnd
     if trainerBlockFor[bannerStarts[1]] then
         overviewEnd = trainerBlockFor[bannerStarts[1]].startIdx - 1
@@ -490,8 +512,13 @@ local function ComputeCraftStructure(contentTable)
         local tb = trainerBlockFor[b]
         local trainerLines = {}
         if tb then
-            for i = tb.trainIdx, tb.closeIdx - 1 do
-                table.insert(trainerLines, contentTable[i])
+            for bi, blk in ipairs(tb.blocks) do
+                if bi > 1 then
+                    table.insert(trainerLines, "")
+                end
+                for i = blk.trainIdx, blk.closeIdx - 1 do
+                    table.insert(trainerLines, contentTable[i])
+                end
             end
         end
 
@@ -2235,6 +2262,12 @@ local function BuildTrainersContent(struct)
     return lines
 end
 
+local function RenderNotesTab(globalName)
+    local data = _G[globalName]
+    DisplayContent(data.notes, data, CRAFT_CONTENT_TOP, 10)
+    contentFrame:SetVerticalScroll(0)
+end
+
 local function RenderOverviewTab(globalName)
     local data = _G[globalName]
     local struct = craftStructureCache[globalName]
@@ -2305,6 +2338,8 @@ SetActiveCraftTab = function(globalName, tabIndex)
         end
     elseif tabIndex == 4 then
         RenderVendorsTab(globalName)
+    elseif tabIndex == 5 then
+        RenderNotesTab(globalName)
     end
 end
 
@@ -2353,6 +2388,14 @@ local function ShowCraftProfession(globalName)
     else
         craftTabButtons[3]:SetText("Trainers")
         craftTabButtons[4]:Hide()
+    end
+    if data.notes then
+        local slot = craftTabButtons[4]:IsShown() and 5 or 4
+        craftTabButtons[5]:ClearAllPoints()
+        craftTabButtons[5]:SetPoint("LEFT", craftTabBar, "LEFT", 6 + (slot - 1) * 114, 0)
+        craftTabButtons[5]:Show()
+    else
+        craftTabButtons[5]:Hide()
     end
     for idx, btn in ipairs(craftTabButtons) do
         btn:SetScript("OnClick", function()
