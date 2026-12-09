@@ -281,6 +281,7 @@ notes = {
 "trainers buy from Thrawn Boltar; Zephras Isle trainers buy from Aedi Thriceforged; Mulgore",
 "has no local vendor - buy from Thund in Orgrimmar, Durotar instead.",
 "WHERE:",
+"      |cFFFF0000[H]|r |cFF33FF99[Thund]|r / |cFF33FF99[Orgrimmar, Durotar]|r",
 "      |cFF66B2FF[A]|r |cFF33FF99[Thrawn Boltar]|r / |cFF33FF99[Kharanos, Dun Morogh]|r",
 "      |cFFFFD700[N]|r |cFF33FF99[Aedi Thriceforged]|r / |cFF33FF99[Shen'dar Village, Zephras Isle]|r",
 "------------------------------------------------------------------------------------------------",
