@@ -29,12 +29,13 @@ ZONE OPTIONS:
 |cFFFF0000[H]|r |cFF33FF99Hillsbrad Foothills|r
       [1] |cFF33FF99Syndicate Watchmen|r, |cFF33FF99Shadow Mages|r, and Rogues at Durnholde Keep.
       [2] |cFF33FF99Hillsbrad Farmhands|r, |cFF33FF99Hillsbrad Farmers|r, and others at the Hillsbrad
-      Fields (Horde only, level |cFF33FFFF22-26|r).
+      Fields (Horde only, level |cFF33FFFF22-26|r). This spot can get busy if a lot of
+      players are questing there.
       Mob level: |cFF33FFFF20-22|r
 
 |cFF33FF99Wetlands|r - the river northeast of Dun Algaz
       |cFF33FF99Mosshide Gnolls|r and |cFF33FF99Mosshide Mongrels|r. Good if you can handle pulling
-      several mobs at once.
+      several mobs at once. Some higher-level gnolls are mixed in, but it's mainly these two.
       Mob level: |cFF33FFFF20-22|r
 
 |cFF33FF99Stonetalon Mountains|r - north of the Charred Vale

@@ -160,6 +160,8 @@ Cooking = {
 "NOTE: Alterac Swiss is sold by |cFF33FF99[Innkeeper Abeqwa]|r / |cFF33FF99[Freewind Post]|r,",
 "|cFF33FF99[Dwane Wertle]|r / |cFF33FF99[Dustwallow Marsh]|r, and |cFF33FF99[Ben Trias]|r /",
 "|cFF33FF99[Stormwind City]|r; skip the Auction House.",
+"NOTE: The site itself still flags this quest's numbers as not fully tested on live yet -",
+"remove this note once the site updates that caveat.",
 "------------------------------------------------------------------------------------------------",
 "",
 "------------------------------------------------------------------------------------------------",
