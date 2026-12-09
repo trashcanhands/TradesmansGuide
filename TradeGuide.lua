@@ -79,7 +79,7 @@ craftTabBarEdge:SetHeight(2)
 craftTabBarEdge:SetPoint("BOTTOMLEFT", craftTabBar, "BOTTOMLEFT", 0, 0)
 craftTabBarEdge:SetPoint("BOTTOMRIGHT", craftTabBar, "BOTTOMRIGHT", 0, 0)
 
-local CRAFT_TABS = { "Overview", "Leveling", "Trainers", "Vendors" }
+local CRAFT_TABS = { "Overview", "Leveling", "Trainers", "Vendors", "Notes" }
 local craftTabButtons = {}
 for idx, label in ipairs(CRAFT_TABS) do
     local btn = CreateFrame("Button", nil, craftTabBar, "UIPanelButtonTemplate")
@@ -2235,6 +2235,12 @@ local function BuildTrainersContent(struct)
     return lines
 end
 
+local function RenderNotesTab(globalName)
+    local data = _G[globalName]
+    DisplayContent(data.notes, data, CRAFT_CONTENT_TOP, 10)
+    contentFrame:SetVerticalScroll(0)
+end
+
 local function RenderOverviewTab(globalName)
     local data = _G[globalName]
     local struct = craftStructureCache[globalName]
@@ -2305,6 +2311,8 @@ SetActiveCraftTab = function(globalName, tabIndex)
         end
     elseif tabIndex == 4 then
         RenderVendorsTab(globalName)
+    elseif tabIndex == 5 then
+        RenderNotesTab(globalName)
     end
 end
 
@@ -2353,6 +2361,14 @@ local function ShowCraftProfession(globalName)
     else
         craftTabButtons[3]:SetText("Trainers")
         craftTabButtons[4]:Hide()
+    end
+    if data.notes then
+        local slot = craftTabButtons[4]:IsShown() and 5 or 4
+        craftTabButtons[5]:ClearAllPoints()
+        craftTabButtons[5]:SetPoint("LEFT", craftTabBar, "LEFT", 6 + (slot - 1) * 114, 0)
+        craftTabButtons[5]:Show()
+    else
+        craftTabButtons[5]:Hide()
     end
     for idx, btn in ipairs(craftTabButtons) do
         btn:SetScript("OnClick", function()
