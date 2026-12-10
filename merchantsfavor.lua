@@ -198,13 +198,7 @@ MerchantsFavor = {
 "            Deflection and Superior Intellect; Enchant Cloak - Agility; Enchant Gloves -",
 "            Arcane Power, Holy Power, Natural Power and Superior Strength; Enchant Off-Hand",
 "            - Wisdom",
-"NOTE: The vendors also sell class relics (idols, totems and librams) in three tiers:",
-"      45 Favor, no reputation [130]: Mystic Mushroom (Idol), Polished Driftwood Icon",
-"            (Totem), Tenets of the Silver Hand (Libram)",
-"      120 Favor, Friendly [210]: Libram of Invocation, Talons of Wrath (Idol), Totem of",
-"            Ancestral Protection",
-"      240 Favor, Honored [300]: Idol of the Dream, Libram of Holy Alacrity, Totem of",
-"            Thunder",
+"NOTE: |cFF33FFFF[Note 1]|r Class relic vendors (Notes tab)",
 "------------------------------------------------------------------------------------------------",
 "ENGINEERING - 26 recipes",
 "WHERE:",
@@ -304,5 +298,17 @@ MerchantsFavor = {
 "Tailoring. Each needs 300 skill, unlocks the profession's title account-wide, and a",
 "character needs 300 skill in that profession to display it.",
 "------------------------------------------------------------------------------------------------"
+  },
+  notes = {
+  "------------------------------------------------------------------------------------------------",
+  "|cFF33FFFFNote 1|r - Class relic tiers",
+  "------------------------------------------------------------------------------------------------",
+  "The vendors also sell class relics (idols, totems and librams) in three tiers:",
+  "      45 Favor, no reputation [130]: Mystic Mushroom (Idol), Polished Driftwood Icon",
+  "            (Totem), Tenets of the Silver Hand (Libram)",
+  "      120 Favor, Friendly [210]: Libram of Invocation, Talons of Wrath (Idol), Totem of",
+  "            Ancestral Protection",
+  "      240 Favor, Honored [300]: Idol of the Dream, Libram of Holy Alacrity, Totem of",
+  "            Thunder"
   }
 }

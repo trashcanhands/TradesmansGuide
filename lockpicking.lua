@@ -13,8 +13,7 @@ Lockpicking = {
 "      Level |cFF33FFFF45|r: max skill |cFF33FFFF225|r",
 "      Level |cFF33FFFF60|r: max skill |cFF33FFFF300|r",
 "",
-"NOTE: wow-professions.com's Forever guide covers the full 1-300 Lockpicking route; none of",
-"it is flagged as unconfirmed.",
+"NOTE: |cFF33FFFF[Note 1]|r Site status (Notes tab)",
 "------------------------------------------------------------------------------------------------",
 "",
 "------------------------------------------------------------------------------------------------",
@@ -33,8 +32,7 @@ Lockpicking = {
 "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
 "|cFF66B2FF[A]|r |cFF33FF99[Redridge Mountains]|r - north of Lake Everstill",
 "Pick the |cFFFFFFFF[Practice Lockbox]|r chests. They respawn quickly, so you can reach 100 here.",
-"NOTE: The Barrens is Horde territory, but Redridge Mountains is contested territory (per",
-"Wowhead), not Alliance territory - either faction can use either spot.",
+"NOTE: |cFF33FFFF[Note 2]|r Redridge Mountains territory (Notes tab)",
 "------------------------------------------------------------------------------------------------",
 "",
 "------------------------------------------------------------------------------------------------",
@@ -78,5 +76,17 @@ Lockpicking = {
 "as the ones on the upper part of the Slag Pit (needs 225). Use this if the Slag Pit",
 "is crowded.",
 "------------------------------------------------------------------------------------------------"
+  },
+  notes = {
+  "------------------------------------------------------------------------------------------------",
+  "|cFF33FFFFNote 1|r - Site status",
+  "------------------------------------------------------------------------------------------------",
+  "wow-professions.com's Forever guide covers the full 1-300 Lockpicking route; none of it is",
+  "flagged as unconfirmed.",
+  "------------------------------------------------------------------------------------------------",
+  "|cFF33FFFFNote 2|r - Redridge Mountains territory",
+  "------------------------------------------------------------------------------------------------",
+  "The Barrens is Horde territory, but Redridge Mountains is contested territory (per Wowhead),",
+  "not Alliance territory - either faction can use either spot."
   }
 }
