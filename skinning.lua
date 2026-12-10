@@ -119,7 +119,7 @@ ZONE:
 |cFF33FF99Un'Goro Crater|r - Fly to Marshal's Refuge. From 250, skin Ravasaurs, Ravasaur
       Runners, Ravasaur Hunters and Venomhide Ravasaurs (level 48-51) in the eastern
       part of the crater. Venomhide Ravasaurs (level 51) are skinnable from 255.
-NOTE: From 280, switch to the dinosaurs in the western part of the crater instead:
+NOTE: From 280, switch to the dinosaurs in the northwestern part of the crater instead:
       Elder Diemetradons and Frenzied Pterrordaxes (level 52-55).
 ------------------------------------------------------------------------------------------------]],
             zones = {
