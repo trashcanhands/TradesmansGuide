@@ -11,11 +11,7 @@ FishingCooking = {
 "|cFFFFFFFF[Bright Baubles]|r (Fishing 100 to use) / |cFFFFFFFF[Aquadynamic Fish Attractor]|r",
 "(buy any you see and keep them for later)",
 "",
-"NOTE: This page follows wow-professions.com's combined Fishing + Cooking route: the efficient",
-"path for leveling both at once, catching fish and immediately cooking them as you go. It does",
-"not replace the standalone Fishing and Cooking pages, which cover each profession on its own",
-"if you are only leveling one of them.",
-"NOTE: Catch and cook counts are the site's own approximations (about, should).",
+"NOTE: |cFF33FFFF[Note 1]|r About this page (Notes tab)",
 "",
 "------------------------------------------------------------------------------------------------",
 "LEVELING FISHING + COOKING",
@@ -360,6 +356,16 @@ FishingCooking = {
 "",
 "NOTE: If you run out of Raw Redgill before 300, fish a bit more in Feralas.",
 "------------------------------------------------------------------------------------------------",
+  },
+  notes = {
+  "------------------------------------------------------------------------------------------------",
+  "|cFF33FFFFNote 1|r - About this page",
+  "------------------------------------------------------------------------------------------------",
+  "This page follows wow-professions.com's combined Fishing + Cooking route: the efficient path",
+  "for leveling both at once, catching fish and immediately cooking them as you go. It does not",
+  "replace the standalone Fishing and Cooking pages, which cover each profession on its own if",
+  "you are only leveling one of them.",
+  "Catch and cook counts are the site's own approximations (about, should)."
   },
   vendorRecipes = {
     {
