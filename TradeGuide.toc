@@ -1,6 +1,6 @@
 ## Interface: 16001
 ## Title: Tradesman's Guide
-## Notes: Efficient leveling of all your trades!
+## Notes: Efficient leveling for all of your professions.
 ## Author: trashcanhands
 ## Version: 2.4.0
 ## SavedVariables: TradeGuideDB
