@@ -47,6 +47,8 @@ MerchantsFavor = {
 "NOTE: Sealed crates give no reputation.",
 "NOTE: A white-quality Waylaid Crate gives exactly half the Merchant's Favor of a green",
 "one (Apprentice 2.5, Journeyman 5, Expert 7.5).",
+"NOTE: Crates also pay a little silver (white crate / green crate): Apprentice 2s 50c / 5s,",
+"Journeyman 5s / 10s, Expert 7s 50c / 15s. Artisan crates pay no silver.",
 "------------------------------------------------------------------------------------------------",
 "APPRENTICE CRATES - what each accepts (Merchant's Favor reward)",
 "------------------------------------------------------------------------------------------------",
