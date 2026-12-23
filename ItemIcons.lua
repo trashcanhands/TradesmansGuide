@@ -288,4 +288,7 @@ ItemIcons = {
   ["Truesilver Rod"] = "INV_Staff_11",
   ["Vision Dust"] = "INV_Enchant_DustVision",
   ["Weak Flux"] = "INV_Misc_Ammo_Gunpowder_02",
+  ["Blue Suede Shoes"] = "INV_Boots_Leather_12",
+  ["Mote of Magic"] = "INV_Elemental_Mote_Mana",
+  ["Wizard Oil"] = "INV_Potion_104",
 }
