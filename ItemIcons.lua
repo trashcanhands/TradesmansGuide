@@ -334,8 +334,4 @@ ItemIcons = {
   ["Enchant Bracer - Lesser Stamina"] = "Spell_Holy_GreaterHeal",
   ["Enchant Bracer - Strength"] = "Spell_Holy_GreaterHeal",
   ["Enchant Bracer - Greater Strength"] = "Spell_Holy_GreaterHeal",
-  ["Plans: Imperial Plate Belt"] = "inv_scroll_03",
-  ["Plans: Imperial Plate Bracers"] = "inv_scroll_03",
-  ["Plans: Imperial Plate Boots"] = "inv_scroll_03",
-  ["Plans: Imperial Plate Leggings"] = "inv_scroll_03",
 }
