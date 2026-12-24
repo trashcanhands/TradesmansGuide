@@ -559,7 +559,38 @@ local function ComputeCraftStructure(contentTable)
     return { overview = overview, brackets = brackets }
 end
 
+local PLANS_CARD_PATTERN = "^|cFF1EFF00%[Plans: [^%]]+%]|r %(skill [%d%-]+%)$"
+
+local function IsCardStartLine(l)
+    return type(l) == "string" and (l:match("^Craft:") ~= nil or l:match(PLANS_CARD_PATTERN) ~= nil)
+end
+
+local function NormalizeCraftLines(lines)
+    local out = {}
+    for _, line in ipairs(lines) do
+        if type(line) ~= "string" then
+            table.insert(out, line)
+        else
+            local rest = line:match("^%s+(.*)$")
+            if rest and (rest:match("^Craft:") or rest:match("^Requires:") or rest:match("^NOTE:")
+                or rest:match("^Dropped by") or rest == "or" or rest:match("^then")
+                or rest:match("^%[%d+%-%d+%]") or rest:match("^%[|cFF%x%x%x%x%x%x")) then
+                line = rest
+            end
+            local range, craft = line:match("^%[(%d+%-%d+)%]%s+(Craft:.*)$")
+            if range then
+                table.insert(out, "[|cFF33FFFF" .. range .. "|r]")
+                table.insert(out, craft)
+            else
+                table.insert(out, line)
+            end
+        end
+    end
+    return out
+end
+
 local function ParseLevelingBlocks(lines)
+    lines = NormalizeCraftLines(lines)
     local blocks = {}
     local i = 1
     local n = #lines
@@ -591,8 +622,8 @@ local function ParseLevelingBlocks(lines)
     end
 
     local function isStopLine(l)
-        return l == nil or l == "" or l:match("^NOTE:") or l:match("^Craft:")
-            or l == "OR" or l:match("^%[|cFF%x%x%x%x%x%x")
+        return l == nil or l == "" or l:match("^NOTE:") or IsCardStartLine(l)
+            or l == "OR" or l == "or" or l:match("^then") or l:match("^%[|cFF%x%x%x%x%x%x")
     end
 
     while i <= n do
@@ -600,7 +631,7 @@ local function ParseLevelingBlocks(lines)
         if type(line) == "string" and line:match("^%[|cFF%x%x%x%x%x%x.-|r%]$") then
             pendingSubrange = line:match("^%[|cFF%x%x%x%x%x%x(.-)|r%]$")
             i = i + 1
-        elseif type(line) == "string" and line:match("^Craft:") then
+        elseif IsCardStartLine(line) then
             flushPlain()
             local card = { type = "card", subrange = pendingSubrange, title = line }
             pendingSubrange = nil
@@ -631,7 +662,7 @@ local function ParseLevelingBlocks(lines)
                 return text, chips
             end
 
-            if lines[i] and lines[i]:match("^Requires:") then
+            if lines[i] and (lines[i]:match("^Requires:") or lines[i]:match("^Dropped by")) then
                 local req, initChips = ExtractEmbeddedChips(lines[i])
                 i = i + 1
                 local reqChips

@@ -167,6 +167,7 @@ ItemIcons = {
 
   ["Expert Cookbook"] = "INV_MISC_BOOK_08",
   ["Expert Fishing: The Bass And You"] = "INV_MISC_BOOK_08",
+  ["Expert Fishing - The Bass and You"] = "INV_Misc_Book_08",
   ["Recipe: Brilliant Smallfish"] = "INV_SCROLL_03",
   ["Recipe: Bristle Whisker Catfish"] = "INV_SCROLL_03",
   ["Recipe: Filet of Redgill"] = "INV_SCROLL_03",
