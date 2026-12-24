@@ -334,4 +334,8 @@ ItemIcons = {
   ["Enchant Bracer - Lesser Stamina"] = "Spell_Holy_GreaterHeal",
   ["Enchant Bracer - Strength"] = "Spell_Holy_GreaterHeal",
   ["Enchant Bracer - Greater Strength"] = "Spell_Holy_GreaterHeal",
+  ["Dazzling Mithril Rapier"] = "inv_sword_30",
+  ["Runed Mithril Hammer"] = "inv_hammer_17",
+  ["Thorium Bracers"] = "inv_bracer_13",
+  ["Thorium Belt"] = "inv_belt_30",
 }
