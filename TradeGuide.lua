@@ -559,7 +559,7 @@ local function ComputeCraftStructure(contentTable)
     return { overview = overview, brackets = brackets }
 end
 
-local PLANS_CARD_PATTERN = "^|cFF1EFF00%[Plans: [^%]]+%]|r %(skill [%d%-]+%)$"
+local PLANS_CARD_PATTERN = "^|cFF1EFF00%[Plans: [^%]]+%]|r %("
 
 local function IsCardStartLine(l)
     return type(l) == "string" and (l:match("^Craft:") ~= nil or l:match(PLANS_CARD_PATTERN) ~= nil)
