@@ -94,13 +94,13 @@ Camping = {
                   title = "|cFF1EFF00[Mana Well]|r",
                   subrange = "20",
                   req = "Materials: 1 |cFFFFFFFF[Peacebloom]|r, 1 |cFF9D9D9D[Empty Vial]|r",
-                  note = "mana regeneration buff (does not stack with Blessing of Wisdom)\nSource: trainer or the Camping 101 quest",
+                  note = "Mana regeneration buff (does not stack with Blessing of Wisdom)\nSource: trainer or the Camping 101 quest",
                 },
                 {
                   title = "|cFF1EFF00[Fermenter]|r",
                   subrange = "140",
                   req = "Materials: 1 |cFF9D9D9D[Leaded Vial]|r, 1 |cFFFFFFFF[Kingsblood]|r, 1 |cFFFFFFFF[Swiftthistle]|r",
-                  note = "crafting station; enables some Alchemy recipes\nBlueprint dropped by:",
+                  note = "Crafting station; enables some Alchemy recipes\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Rath'mael", loc = "Ruins of Lordaeron" },
                   },
@@ -109,7 +109,7 @@ Camping = {
                   title = "|cFF1EFF00[Alchemy Laboratory]|r",
                   subrange = "300",
                   req = "Materials: 1 |cFF1EFF00[Lich's Index Finger]|r, 1 |cFF9D9D9D[Crystal Vial]|r, 2 |cFFFFFFFF[Dreamfoil]|r",
-                  note = "crafting station; enables some Alchemy recipes\nBlueprint dropped by:",
+                  note = "Crafting station; enables some Alchemy recipes\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Ras Frostwhisper", loc = "Scholomance" },
                   },
@@ -135,7 +135,7 @@ Camping = {
                   title = "|cFF1EFF00[Anvil]|r",
                   subrange = "140",
                   req = "Materials: 5 |cFFFFFFFF[Bronze Bar]|r, 2 |cFFFFFFFF[Coarse Grinding Stone]|r, 2 |cFFFFFFFF[Medium Leather]|r",
-                  note = "a usable anvil\nBlueprint dropped by:",
+                  note = "A usable anvil\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Gilnid", loc = "The Deadmines" },
                   },
@@ -144,7 +144,7 @@ Camping = {
                   title = "|cFF1EFF00[Master Forge]|r",
                   subrange = "300",
                   req = "Materials: 1 |cFF1EFF00[Golem Heart]|r, 5 |cFFFFFFFF[Thorium Bar]|r, 2 |cFFFFFFFF[Rugged Leather]|r",
-                  note = "crafting station; enables many Blacksmithing recipes\nBlueprint dropped by:",
+                  note = "Crafting station; enables many Blacksmithing recipes\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Golem Lord Argelmach", loc = "Blackrock Depths" },
                   },
@@ -170,7 +170,7 @@ Camping = {
                   title = "|cFF1EFF00[Arcane Salvager]|r",
                   subrange = "140",
                   req = "Materials: 2 |cFFFFFFFF[Vision Dust]|r, 1 |cFFFFFFFF[Lesser Nether Essence]|r",
-                  note = "improves disenchanting results\nBlueprint dropped by:",
+                  note = "Improves disenchanting results\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Shade of the Archmage", loc = "City of Dalaran" },
                   },
@@ -179,7 +179,7 @@ Camping = {
                   title = "|cFF1EFF00[Arcane Forge]|r",
                   subrange = "300",
                   req = "Materials: 1 |cFF1EFF00[Maker's Spark]|r, 2 |cFFFFFFFF[Large Brilliant Shard]|r, 4 |cFFFFFFFF[Greater Eternal Essence]|r",
-                  note = "crafting station; enables some Enchanting recipes\nBlueprint dropped by:",
+                  note = "Crafting station; enables some Enchanting recipes\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Nanaya", loc = "Shaper's Terrace, Un'Goro Crater" },
                   },
@@ -199,13 +199,13 @@ Camping = {
                   title = "|cFF1EFF00[Reagent Bot]|r",
                   subrange = "20",
                   req = "Materials: 1 |cFFFFFFFF[Handful of Copper Bolts]|r, 1 |cFFFFFFFF[Copper Tube]|r",
-                  note = "summons a vendor selling class reagents and profession supplies for everyone at the camp\nSource: trainer or the Camping 101 quest",
+                  note = "Summons a vendor selling class reagents and profession supplies for everyone at the camp\nSource: trainer or the Camping 101 quest",
                 },
                 {
                   title = "|cFF1EFF00[Repair Bot]|r",
                   subrange = "140",
                   req = "Materials: 2 |cFFFFFFFF[Whirring Bronze Gizmo]|r, 1 |cFFFFFFFF[Bronze Tube]|r, 1 |cFFFFFFFF[Heavy Leather]|r",
-                  note = "repairs gear for everyone at the camp\nBlueprint dropped by:",
+                  note = "Repairs gear for everyone at the camp\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Sneed", loc = "The Deadmines" },
                   },
@@ -214,7 +214,7 @@ Camping = {
                   title = "|cFF1EFF00[Anarchist's Workbench]|r",
                   subrange = "300",
                   req = "Materials: 1 |cFF1EFF00[Essence of Anarchy]|r, 2 |cFFFFFFFF[Thorium Widget]|r",
-                  note = "crafting station; enables some Engineering recipes\nBlueprint dropped by:",
+                  note = "Crafting station; enables some Engineering recipes\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Ezra Grimm", loc = "Stratholme" },
                   },
@@ -234,13 +234,13 @@ Camping = {
                   title = "|cFF1EFF00[Camp Tent]|r",
                   subrange = "20",
                   req = "Materials: 5 |cFFFFFFFF[Light Leather]|r",
-                  note = "rested experience up to 5% of a level, once per hour (blocked by a debuff until the hour passes)\nSource: trainer or the Camping 101 quest",
+                  note = "Rested experience up to 5% of a level, once per hour (blocked by a debuff until the hour passes)\nSource: trainer or the Camping 101 quest",
                 },
                 {
                   title = "|cFF1EFF00[Tanning Rack]|r",
                   subrange = "125",
                   req = "Materials: 5 |cFFFFFFFF[Medium Leather]|r, 3 |cFF9D9D9D[Fine Thread]|r, 2 |cFFFFFFFF[Simple Wood]|r",
-                  note = "crafting station; enables many Leatherworking recipes\nBlueprint dropped by:",
+                  note = "Crafting station; enables many Leatherworking recipes\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Razorclaw the Butcher", loc = "Shadowfang Keep" },
                   },
@@ -249,7 +249,7 @@ Camping = {
                   title = "|cFF1EFF00[Sewing Machine]|r",
                   subrange = "300",
                   req = "Materials: 1 |cFF1EFF00[Undeath Engine]|r, 5 |cFFFFFFFF[Rugged Leather]|r, 1 |cFF9D9D9D[Rune Thread]|r",
-                  note = "crafting station; enables many Leatherworking recipes\nBlueprint dropped by:",
+                  note = "Crafting station; enables many Leatherworking recipes\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Vectus", loc = "Scholomance" },
                   },
@@ -269,13 +269,13 @@ Camping = {
                   title = "|cFF1EFF00[Faction Banner]|r",
                   subrange = "20",
                   req = "Materials: 1 |cFFFFFFFF[Bolt of Linen Cloth]|r, 1 |cFF9D9D9D[Coarse Thread]|r",
-                  note = "spirit buff for your own faction (does not stack with Divine Spirit); Horde and Alliance have separate banners\nSource: trainer or the Camping 101 quest",
+                  note = "Spirit buff for your own faction (does not stack with Divine Spirit); Horde and Alliance have separate banners\nSource: trainer or the Camping 101 quest",
                 },
                 {
                   title = "|cFF1EFF00[Spinning Wheel]|r",
                   subrange = "140",
                   req = "Materials: 2 |cFFFFFFFF[Simple Wood]|r, 5 |cFFFFFFFF[Bolt of Silk Cloth]|r, 3 |cFF9D9D9D[Fine Thread]|r",
-                  note = "crafting station; enables many Tailoring recipes\nBlueprint dropped by:",
+                  note = "Crafting station; enables many Tailoring recipes\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Unstable Sentinel", loc = "City of Dalaran" },
                   },
@@ -284,7 +284,7 @@ Camping = {
                   title = "|cFF1EFF00[Loom]|r",
                   subrange = "300",
                   req = "Materials: 1 |cFF1EFF00[Bottled Screams]|r, 4 |cFFFFFFFF[Bolt of Runecloth]|r, 4 |cFFFFFFFF[Simple Wood]|r",
-                  note = "crafting station; enables many Tailoring recipes\nBlueprint dropped by:",
+                  note = "Crafting station; enables many Tailoring recipes\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Baroness Anastari", loc = "Stratholme" },
                   },
@@ -310,7 +310,7 @@ Camping = {
                   title = "|cFF1EFF00[Greenhouse]|r",
                   subrange = "140",
                   req = "Materials: 2 |cFFFFFFFF[Simple Wood]|r, 1 |cFFFFFFFF[Arthas' Tears]|r, 1 |cFFFFFFFF[Purple Lotus]|r",
-                  note = "grows herbs from seeds you plant\nBlueprint dropped by:",
+                  note = "Grows herbs from seeds you plant\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Shadetooth", loc = "Excavation Site: Wetlands" },
                   },
@@ -319,7 +319,7 @@ Camping = {
                   title = "|cFF1EFF00[Seed Hybridizer]|r",
                   subrange = "300",
                   req = "Materials: 4 |cFFFFFFFF[Mountain Silversage]|r, 1 |cFF9D9D9D[Crystal Vial]|r, 2 |cFFFFFFFF[Runecloth]|r",
-                  note = "multiplies seeds, or combines them into rarer ones\nBlueprint dropped by:",
+                  note = "Multiplies seeds, or combines them into rarer ones\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Tendris Warpwood", loc = "Dire Maul" },
                   },
@@ -339,13 +339,13 @@ Camping = {
                   title = "|cFF1EFF00[Lodestone]|r",
                   subrange = "20",
                   req = "Materials: 1 |cFFFFFFFF[Rough Stone]|r, 1 |cFFFFFFFF[Copper Bar]|r",
-                  note = "melee Attack Power buff (does not stack with Blessing of Might)\nSource: trainer or the Camping 101 quest",
+                  note = "Melee Attack Power buff (does not stack with Blessing of Might)\nSource: trainer or the Camping 101 quest",
                 },
                 {
                   title = "|cFF1EFF00[Rock Garden]|r",
                   subrange = "140",
                   req = "Materials: 2 |cFFFFFFFF[Heavy Stone]|r, 1 |cFFFFFFFF[Iron Ore]|r, 1 |cFF00FF00[Silver Bar]|r",
-                  note = "a common mining node that grows over time\nBlueprint dropped by:",
+                  note = "A common mining node that grows over time\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Relic Guardian", loc = "Excavation Site: Wetlands" },
                   },
@@ -354,7 +354,7 @@ Camping = {
                   title = "|cFF1EFF00[Molten Foundry]|r",
                   subrange = "300",
                   req = "Materials: 5 |cFFFFFFFF[Thorium Bar]|r, 2 |cFFFFFFFF[Dense Stone]|r, 1 |cFF00FF00[Truesilver Bar]|r",
-                  note = "crafting station; required to smelt Heavy Thorium\nBlueprint dropped by:",
+                  note = "Crafting station; required to smelt Heavy Thorium\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Ambassador Flamelash", loc = "Blackrock Depths" },
                   },
@@ -380,7 +380,7 @@ Camping = {
                   title = "|cFF1EFF00[Field Guide]|r",
                   subrange = "140",
                   req = "Materials: 3 |cFFFFFFFF[Medium Leather]|r, 2 |cFFFFFFFF[Slimy Murloc Scale]|r, 1 |cFF9D9D9D[Fine Thread]|r",
-                  note = "a book anyone can read to learn Track Beasts\nBlueprint dropped by:",
+                  note = "A book anyone can read to learn Track Beasts\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Lady Anacondra", loc = "Wailing Caverns" },
                   },
@@ -389,7 +389,7 @@ Camping = {
                   title = "|cFF1EFF00[Trapper's Workbench]|r",
                   subrange = "300",
                   req = "Materials: 2 |cFFFFFFFF[Simple Wood]|r, 4 |cFFFFFFFF[Heavy Leather]|r, 1 |cFFFFFFFF[Iron Bar]|r",
-                  note = "a workbench holding one trap\nBlueprint dropped by:",
+                  note = "A workbench holding one trap\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "The Beast", loc = "Upper Blackrock Spire" },
                     { color = "FFD700", name = "Houndmaster Loksey", loc = "Scarlet Monastery" },
@@ -419,7 +419,7 @@ Camping = {
                   title = "|cFF1EFF00[Iron Oven]|r",
                   subrange = "300",
                   req = "Materials: 10 |cFFFFFFFF[Simple Flour]|r, 5 |cFF9D9D9D[Refreshing Spring Water]|r, 4 |cFF9D9D9D[Soothing Spices]|r",
-                  note = "crafting station; enables the most advanced Cooking recipes\nBlueprint dropped by:",
+                  note = "Crafting station; enables the most advanced Cooking recipes\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Quartermaster Zigris", loc = "Lower Blackrock Spire" },
                   },
@@ -445,7 +445,7 @@ Camping = {
                   title = "|cFF1EFF00[Toxin Study]|r",
                   subrange = "140",
                   req = "Materials: 1 |cFFFFFFFF[Anti-Venom]|r, 2 |cFFFFFFFF[Mageweave Bandage]|r, 2 |cFFFFFFFF[Simple Wood]|r",
-                  note = "lets you craft healing potions and anti-venoms\nBlueprint dropped by:",
+                  note = "Lets you craft healing potions and anti-venoms\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Commander Springvale", loc = "Shadowfang Keep" },
                   },
@@ -454,7 +454,7 @@ Camping = {
                   title = "|cFF1EFF00[Plague Doctor's Laboratory]|r",
                   subrange = "300",
                   req = "Materials: 2 |cFFFFFFFF[Simple Wood]|r, 2 |cFFFFFFFF[Strong Anti-Venom]|r, 5 |cFFFFFFFF[Heavy Runecloth Bandage]|r",
-                  note = "lets you craft healing potions and poultices\nBlueprint dropped by:",
+                  note = "Lets you craft healing potions and poultices\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Doctor Theolen Krastinov", loc = "Scholomance" },
                   },
@@ -480,7 +480,7 @@ Camping = {
                   title = "|cFF1EFF00[Fishing Rack]|r",
                   subrange = "140",
                   req = "Materials: 2 |cFFFFFFFF[Simple Wood]|r, 1 |cFF9D9D9D[Crystal Vial]|r, 2 |cFFFFFFFF[Raw Mithril Head Trout]|r",
-                  note = "uncommon fish and Fishing lures for one hour\nBlueprint dropped by:",
+                  note = "Uncommon fish and Fishing lures for one hour\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Gelihast", loc = "Blackfathom Deeps" },
                   },
@@ -489,7 +489,7 @@ Camping = {
                   title = "|cFF1EFF00[Fishing Hut]|r",
                   subrange = "300",
                   req = "Materials: 5 |cFFFFFFFF[Simple Wood]|r, 2 |cFFFFFFFF[Bolt of Runecloth]|r, 1 |cFFFFFFFF[Seasonal Fish Steaks]|r",
-                  note = "rare fish and Fishing lures for one hour\nBlueprint dropped by:",
+                  note = "Rare fish and Fishing lures for one hour\nBlueprint dropped by:",
                   chips = {
                     { color = "FFD700", name = "Jammal'an the Prophet", loc = "Sunken Temple" },
                   },
