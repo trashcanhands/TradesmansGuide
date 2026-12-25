@@ -232,7 +232,14 @@ MerchantsFavor = {
                 {
                   title = "|cFF33FFFFHerbs|r",
                   req = "Reward: 10 Merchant's Favor",
-                  note = "Fill with: 10 Stranglekelp, Bruiseweed, Wild Steelbloom, Grave Moss or Kingsblood",
+                  note = "Fill with ONE of:",
+                  chips = {
+                    { color = "FFFFFF", name = "10 Stranglekelp" },
+                    { color = "FFFFFF", name = "10 Bruiseweed" },
+                    { color = "FFFFFF", name = "10 Wild Steelbloom" },
+                    { color = "FFFFFF", name = "10 Grave Moss" },
+                    { color = "FFFFFF", name = "10 Kingsblood" },
+                  },
                   noIcon = true,
                 },
                 {
