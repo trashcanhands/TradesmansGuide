@@ -601,6 +601,7 @@ FishingCooking = {
                 {
                   title = "|cFF1EFF00[Apprentice Fishing]|r",
                   req = "1s",
+                  note = "Every route's Fishing trainer also teaches Journeyman Fishing once you reach level 10.",
                   noIcon = true,
                 },
               },
@@ -646,10 +647,6 @@ FishingCooking = {
                 { color = "FFD700", name = "Krix", loc = "Powderfuse Port, Riverglades" },
                 { color = "FFD700", name = "Myizz Luckycatch", loc = "Booty Bay, Stranglethorn Vale" },
               },
-            },
-            {
-              type = "text",
-              text = "NOTE: Every route's Fishing trainer also teaches Journeyman Fishing once you reach level 10.",
             },
             {
               type = "banner",
@@ -822,68 +819,68 @@ FishingCooking = {
           cards = {
             {
               chips = {
-                { loc = "Sen'jin Village, Durotar", color = "FF0000", name = "Zansoa" },
+                { color = "FF0000", loc = "Sen'jin Village, Durotar", name = "Zansoa" },
               },
               title = "|cFFFFFFFF[Recipe: Slitherskin Mackerel]|r",
             },
             {
-              chips = {
-                { loc = "Bloodhoof Village, Mulgore", color = "FF0000", name = "Harn Longcast" },
-                { loc = "Death's Watch Waystation, Tirisfal Glades", color = "FF0000", name = "Martine Tramblay" },
-                { loc = "Thunder Bluff", color = "FF0000", name = "Sewa Mistrunner" },
-                { loc = "Goldshire, Elwynn Forest", color = "66B2FF", name = "Tharynn Bouden" },
-                { loc = "Iceflow Lake, Dun Morogh", color = "66B2FF", name = "Gretta Ganter" },
-                { loc = "Dolanaar, Teldrassil", color = "66B2FF", name = "Nyoma" },
-              },
               title = "|cFFFFFFFF[Recipe: Brilliant Smallfish]|r",
               note = "Starting-zone recipe; pick whichever vendor matches your starting route. Zephras Isle has no local vendor.",
+              chips = {
+                { color = "FF0000", loc = "Bloodhoof Village, Mulgore", name = "Harn Longcast" },
+                { color = "FF0000", loc = "Death's Watch Waystation, Tirisfal Glades", name = "Martine Tramblay" },
+                { color = "FF0000", loc = "Thunder Bluff", name = "Sewa Mistrunner" },
+                { color = "66B2FF", loc = "Goldshire, Elwynn Forest", name = "Tharynn Bouden" },
+                { color = "66B2FF", loc = "Iceflow Lake, Dun Morogh", name = "Gretta Ganter" },
+                { color = "66B2FF", loc = "Dolanaar, Teldrassil", name = "Nyoma" },
+              },
             },
             {
-              chips = {
-                { loc = "Bloodhoof Village, Mulgore", color = "FF0000", name = "Harn Longcast" },
-                { loc = "Goldshire, Elwynn Forest", color = "66B2FF", name = "Tharynn Bouden" },
-                { loc = "Dolanaar, Teldrassil", color = "66B2FF", name = "Nyoma" },
-                { loc = "Thunder Bluff", color = "FF0000", name = "Naal Mistrunner" },
-                { loc = "Undercity", color = "FF0000", name = "Lizbeth Cromwell" },
-              },
               title = "|cFFFFFFFF[Recipe: Longjaw Mud Snapper]|r",
               note = "Several starting-zone vendors also carry this; also sold later in Thunder Bluff/Undercity.",
+              chips = {
+                { color = "FF0000", loc = "Bloodhoof Village, Mulgore", name = "Harn Longcast" },
+                { color = "66B2FF", loc = "Goldshire, Elwynn Forest", name = "Tharynn Bouden" },
+                { color = "66B2FF", loc = "Dolanaar, Teldrassil", name = "Nyoma" },
+                { color = "FF0000", loc = "Thunder Bluff", name = "Naal Mistrunner" },
+                { color = "FF0000", loc = "Undercity", name = "Lizbeth Cromwell" },
+              },
             },
             {
-              chips = {
-                { loc = "Thunder Bluff", color = "FF0000", name = "Naal Mistrunner" },
-                { loc = "Undercity", color = "FF0000", name = "Ronald Burch" },
-                { loc = "Stormwind City", color = "66B2FF", name = "Catherine Leland" },
-              },
               title = "|cFFFFFFFF[Recipe: Bristle Whisker Catfish]|r",
               note = "No Orgrimmar vendor - buy on the Auction House or in Thunder Bluff instead.",
+              chips = {
+                { color = "FF0000", loc = "Thunder Bluff", name = "Naal Mistrunner" },
+                { color = "FF0000", loc = "Undercity", name = "Ronald Burch" },
+                { color = "66B2FF", loc = "Stormwind City", name = "Catherine Leland" },
+              },
             },
             {
-              chips = {
-                { loc = "Booty Bay, Stranglethorn Vale", color = "FFD700", name = "Old Man Heming" },
-              },
               title = "|cFF1EFF00[Expert Fishing - The Bass and You]|r",
               req = "Cost: 1g",
+              chips = {
+                { color = "FFD700", loc = "Booty Bay, Stranglethorn Vale", name = "Old Man Heming" },
+              },
             },
             {
               chips = {
-                { loc = "Booty Bay, Stranglethorn Vale", color = "FFD700", name = "Kelsey Yance" },
+                { color = "FFD700", loc = "Booty Bay, Stranglethorn Vale", name = "Kelsey Yance" },
               },
               title = "|cFFFFFFFF[Recipe: Mithril Head Trout]|r",
             },
             {
               chips = {
-                { loc = "Booty Bay, Stranglethorn Vale", color = "FFD700", name = "Kelsey Yance" },
+                { color = "FFD700", loc = "Booty Bay, Stranglethorn Vale", name = "Kelsey Yance" },
               },
               title = "|cFFFFFFFF[Recipe: Filet of Redgill]|r",
             },
             {
-              chips = {
-                { loc = "Shadowprey Village, Desolace", color = "FF0000", name = "Wulan" },
-                { loc = "Silverwind Refuge, Ashenvale", color = "66B2FF", name = "Shandrina" },
-              },
               title = "|cFF1EFF00[Expert Cookbook]|r",
               note = "Only need one of these - whichever matches your 130-205 route variant.",
+              chips = {
+                { color = "FF0000", loc = "Shadowprey Village, Desolace", name = "Wulan" },
+                { color = "66B2FF", loc = "Silverwind Refuge, Ashenvale", name = "Shandrina" },
+              },
             },
           },
         },
