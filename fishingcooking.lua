@@ -148,8 +148,8 @@ FishingCooking = {
               text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
             },
             {
-              type = "label",
-              text = "Fishing",
+              type = "banner",
+              text = "FISHING",
             },
             {
               type = "text",
@@ -227,8 +227,8 @@ FishingCooking = {
               },
             },
             {
-              type = "label",
-              text = "Cooking",
+              type = "banner",
+              text = "COOKING",
             },
             {
               type = "cards",
@@ -269,6 +269,10 @@ FishingCooking = {
               text = "NOTE: Needs Expert Fishing (character level 20, Fishing 125) first. Cooking has no trained rank here - you just need Cooking 125 to read the Expert Cookbook (see below).",
             },
             {
+              type = "banner",
+              text = "SHARED STEP",
+            },
+            {
               type = "cards",
               cols = 1,
               cards = {
@@ -282,6 +286,16 @@ FishingCooking = {
                   },
                   noIcon = true,
                 },
+              },
+            },
+            {
+              type = "banner",
+              text = "FISHING ROUTE - PICK A VARIANT",
+            },
+            {
+              type = "cards",
+              cols = 1,
+              cards = {
                 {
                   title = "Variant A - |cFF33FF99[Stonetalon Mountains]|r + |cFF33FF99[Desolace]|r",
                   req = "Fly Ratchet to Sun Rock Retreat; buy 7 |cFFFFFFFF[Nightcrawlers]|r from Kulwia (2 used by 150, keep 5 for Dustwallow Marsh). Fish open water with a Nightcrawler until Fishing 205: ~95 Raw Longjaw Mud Snapper, ~145 Raw Bristle Whisker Catfish.\nFly to Shadowprey Village; buy the |cFF1EFF00[Expert Cookbook]|r from Wulan (top floor, eastern-most building), and 20 |cFFFFFFFF[Alterac Swiss]|r from Innkeeper Sikewa - you'll need them for the Artisan Cooking quest.",
@@ -300,6 +314,16 @@ FishingCooking = {
                   },
                   noIcon = true,
                 },
+              },
+            },
+            {
+              type = "banner",
+              text = "COOKING",
+            },
+            {
+              type = "cards",
+              cols = 1,
+              cards = {
                 {
                   title = "Cooking 100-175 (both variants)",
                   req = "Cook Longjaw Mud Snapper if still below 100. Read the |cFF1EFF00[Expert Cookbook]|r at Cooking 125 - without it you stop gaining skill past 150, which matters most if you go AFK while cooking. Learn |cFF1EFF00[Recipe: Bristle Whisker Catfish]|r and make as many as you can. Target: close to 175; you'll catch more later if short.",
@@ -398,6 +422,10 @@ FishingCooking = {
               text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
             },
             {
+              type = "banner",
+              text = "FISHING",
+            },
+            {
               type = "cards",
               cols = 1,
               cards = {
@@ -406,6 +434,16 @@ FishingCooking = {
                   req = "After the Artisan Fishing quest, keep fishing |cFF33FF99[Dustwallow Marsh]|r until Fishing 255 (don't fish the ocean - you'll catch Raw Rockscale Cod instead of Raw Mithril Head Trout)",
                   noIcon = true,
                 },
+              },
+            },
+            {
+              type = "banner",
+              text = "COOKING",
+            },
+            {
+              type = "cards",
+              cols = 1,
+              cards = {
                 {
                   title = "2. Cook",
                   req = "Cook at |cFF33FF99[Brackenwall Village]|r (|cFFFF0000[H]|r) or |cFF33FF99[Theramore Isle]|r (|cFF66B2FF[A]|r), or use a campfire if you have one",
@@ -548,198 +586,228 @@ FishingCooking = {
     },
     {
       label = "Trainers",
-      blocks = {
+      pills = {
         {
-          type = "banner",
-          text = "Fishing: 1 - 75",
-        },
-        {
-          type = "cards",
-          cols = 1,
-          cards = {
+          label = "Fishing",
+          blocks = {
             {
-              title = "|cFF1EFF00[Apprentice Fishing]|r",
-              req = "1s",
-              noIcon = true,
-            },
-          },
-        },
-        {
-          type = "chips",
-          label = "Alliance trainers",
-          chips = {
-            { color = "66B2FF", name = "Lee Brown", loc = "Crystal Lake, Elwynn Forest" },
-            { color = "66B2FF", name = "Paxton Ganter", loc = "Iceflow Lake, Dun Morogh" },
-            { color = "66B2FF", name = "Androl Oakhand", loc = "Rut'theran Village, Teldrassil" },
-            { color = "66B2FF", name = "Arnold Leland", loc = "Stormwind City, Elwynn Forest" },
-            { color = "66B2FF", name = "Astaia", loc = "Darnassus, Teldrassil" },
-            { color = "66B2FF", name = "Grimnur Stonebrand", loc = "Ironforge, Dun Morogh" },
-            { color = "66B2FF", name = "Brannock", loc = "Feathermoon Stronghold, Feralas" },
-            { color = "66B2FF", name = "Donald Rabonne", loc = "Southshore, Hillsbrad Foothills" },
-            { color = "66B2FF", name = "Warg Deepwater", loc = "The Loch, Loch Modan" },
-            { color = "66B2FF", name = "Matthew Hooper", loc = "Lake Everstill, Redridge Mountains" },
-            { color = "66B2FF", name = "Harold Riggs", loc = "Menethil Harbor, Wetlands" },
-          },
-        },
-        {
-          type = "chips",
-          label = "Horde trainers",
-          chips = {
-            { color = "FF0000", name = "Lau'Tiki", loc = "Durotar" },
-            { color = "FF0000", name = "Uthan Stillwater", loc = "Stonebull Lake, Mulgore" },
-            { color = "FF0000", name = "Clyde Kellen", loc = "Brightwater Lake, Tirisfal Glades" },
-            { color = "FF0000", name = "Lumak", loc = "Orgrimmar, Durotar" },
-            { color = "FF0000", name = "Armand Cromwell", loc = "Undercity, Tirisfal Glades" },
-            { color = "FF0000", name = "Kah Mistrunner", loc = "Thunder Bluff, Mulgore" },
-            { color = "FF0000", name = "Kil'Hiwana", loc = "Zoram'gar Outpost, Ashenvale" },
-            { color = "FF0000", name = "Lui'Mala", loc = "Shadowprey Village, Desolace" },
-            { color = "FF0000", name = "Katoom the Angler", loc = "Revantusk Village, The Hinterlands" },
-          },
-        },
-        {
-          type = "chips",
-          label = "Neutral trainers",
-          chips = {
-            { color = "FFD700", name = "Baelann Swiftcurrent", loc = "Valanaar, Zephras Isle" },
-            { color = "FFD700", name = "Fenn Fairweather", loc = "Shen'dar Village, Zephras Isle" },
-            { color = "FFD700", name = "Krix", loc = "Powderfuse Port, Riverglades" },
-            { color = "FFD700", name = "Myizz Luckycatch", loc = "Booty Bay, Stranglethorn Vale" },
-          },
-        },
-        {
-          type = "text",
-          text = "NOTE: Every route's Fishing trainer also teaches Journeyman Fishing once you reach level 10.",
-        },
-        {
-          type = "banner",
-          text = "Fishing: 75 - 130   Cooking: 1 - 100",
-        },
-        {
-          type = "cards",
-          cols = 1,
-          cards = {
-            {
-              title = "|cFF1EFF00[Journeyman Fishing]|r",
-              req = "Requires Character Level 10; Raises Cap [75] > [150]. Also requires: Fishing 50, 5s. Any Fishing trainer teaches it.",
-              noIcon = true,
+              type = "banner",
+              text = "Fishing: 1 - 75",
             },
             {
-              title = "|cFF1EFF00[Apprentice Cook]|r",
-              req = "No level/skill requirement; Raises Cap [0] > [75]",
-              note = "SOURCE: wow-professions.com's Forever guide. Every trainer teaches both Apprentice and Journeyman Cooking.",
-              noIcon = true,
-            },
-          },
-        },
-        {
-          type = "chips",
-          label = "Horde cooking trainers",
-          chips = {
-            { color = "FF0000", name = "Zamja", loc = "Orgrimmar, Durotar" },
-            { color = "FF0000", name = "Aska Mistrunner", loc = "Thunder Bluff, Mulgore" },
-            { color = "FF0000", name = "Eunice Burch", loc = "Undercity, Tirisfal Glades" },
-            { color = "FF0000", name = "Cook Torka", loc = "Razor Hill, Durotar" },
-            { color = "FF0000", name = "Pyall Silentstride", loc = "Bloodhoof Village, Mulgore" },
-            { color = "FF0000", name = "Gorg", loc = "Rog'mar, Riverglades" },
-            { color = "FF0000", name = "Mudduk", loc = "Grom'gol Base Camp, Stranglethorn Vale" },
-            { color = "FF0000", name = "Duhng", loc = "The Barrens" },
-            { color = "FF0000", name = "William Pickman", loc = "Brill, Tirisfal Glades" },
-          },
-        },
-        {
-          type = "chips",
-          label = "Alliance cooking trainers",
-          chips = {
-            { color = "66B2FF", name = "Alegorn", loc = "Darnassus, Teldrassil" },
-            { color = "66B2FF", name = "Daryl Riknussun", loc = "Ironforge, Dun Morogh" },
-            { color = "66B2FF", name = "Stephen Ryback", loc = "Stormwind City, Elwynn Forest" },
-            { color = "66B2FF", name = "Katherine Lee", loc = "Dalaran, Alterac Mountains" },
-            { color = "66B2FF", name = "Paige", loc = "Dalaran, Alterac Mountains" },
-            { color = "66B2FF", name = "Cook Ghilm", loc = "Gol'Bolar Quarry, Dun Morogh" },
-            { color = "66B2FF", name = "Gremlock Pilsnor", loc = "Kharanos, Dun Morogh" },
-            { color = "66B2FF", name = "Tomas", loc = "Goldshire, Elwynn Forest" },
-            { color = "66B2FF", name = "Crystal Boughman", loc = "Lakeshire, Redridge Mountains" },
-            { color = "66B2FF", name = "Zarrin", loc = "Dolanaar, Teldrassil" },
-          },
-        },
-        {
-          type = "chips",
-          label = "Neutral cooking trainers",
-          chips = {
-            { color = "FFD700", name = "Nyalah Brightfire", loc = "Valanaar, Zephras Isle" },
-            { color = "FFD700", name = "Zerril Softbreeze", loc = "Shen'dar Village, Zephras Isle" },
-          },
-        },
-        {
-          type = "cards",
-          cols = 1,
-          cards = {
-            {
-              title = "|cFF1EFF00[Journeyman Cook]|r",
-              req = "Raises Cap [75] > [150]",
-              note = "Every Cooking trainer teaches it. Learn it at 50, before 75",
-              noIcon = true,
-            },
-          },
-        },
-        {
-          type = "banner",
-          text = "Fishing: 130 - 205   Cooking: 100 - 175",
-        },
-        {
-          type = "cards",
-          cols = 1,
-          cards = {
-            {
-              title = "|cFF1EFF00[Expert Fishing - The Bass and You]|r",
-              req = "Requires Character Level 20; Fishing 125; 1g; Raises Cap [150] > [225]",
-              chips = {
-                { color = "FFD700", name = "Old Man Heming", loc = "Booty Bay, Stranglethorn Vale" },
+              type = "cards",
+              cols = 1,
+              cards = {
+                {
+                  title = "|cFF1EFF00[Apprentice Fishing]|r",
+                  req = "1s",
+                  noIcon = true,
+                },
               },
             },
             {
-              title = "|cFF1EFF00[Expert Cookbook]|r",
-              req = "Cooking 125; Raises Cap [150] > [225]",
+              type = "chips",
+              label = "Alliance trainers",
               chips = {
-                { color = "FF0000", name = "Wulan", loc = "Shadowprey Village, Desolace" },
-                { color = "66B2FF", name = "Shandrina", loc = "Silverwind Refuge, Ashenvale" },
+                { color = "66B2FF", name = "Lee Brown", loc = "Crystal Lake, Elwynn Forest" },
+                { color = "66B2FF", name = "Paxton Ganter", loc = "Iceflow Lake, Dun Morogh" },
+                { color = "66B2FF", name = "Androl Oakhand", loc = "Rut'theran Village, Teldrassil" },
+                { color = "66B2FF", name = "Arnold Leland", loc = "Stormwind City, Elwynn Forest" },
+                { color = "66B2FF", name = "Astaia", loc = "Darnassus, Teldrassil" },
+                { color = "66B2FF", name = "Grimnur Stonebrand", loc = "Ironforge, Dun Morogh" },
+                { color = "66B2FF", name = "Brannock", loc = "Feathermoon Stronghold, Feralas" },
+                { color = "66B2FF", name = "Donald Rabonne", loc = "Southshore, Hillsbrad Foothills" },
+                { color = "66B2FF", name = "Warg Deepwater", loc = "The Loch, Loch Modan" },
+                { color = "66B2FF", name = "Matthew Hooper", loc = "Lake Everstill, Redridge Mountains" },
+                { color = "66B2FF", name = "Harold Riggs", loc = "Menethil Harbor, Wetlands" },
+              },
+            },
+            {
+              type = "chips",
+              label = "Horde trainers",
+              chips = {
+                { color = "FF0000", name = "Lau'Tiki", loc = "Durotar" },
+                { color = "FF0000", name = "Uthan Stillwater", loc = "Stonebull Lake, Mulgore" },
+                { color = "FF0000", name = "Clyde Kellen", loc = "Brightwater Lake, Tirisfal Glades" },
+                { color = "FF0000", name = "Lumak", loc = "Orgrimmar, Durotar" },
+                { color = "FF0000", name = "Armand Cromwell", loc = "Undercity, Tirisfal Glades" },
+                { color = "FF0000", name = "Kah Mistrunner", loc = "Thunder Bluff, Mulgore" },
+                { color = "FF0000", name = "Kil'Hiwana", loc = "Zoram'gar Outpost, Ashenvale" },
+                { color = "FF0000", name = "Lui'Mala", loc = "Shadowprey Village, Desolace" },
+                { color = "FF0000", name = "Katoom the Angler", loc = "Revantusk Village, The Hinterlands" },
+              },
+            },
+            {
+              type = "chips",
+              label = "Neutral trainers",
+              chips = {
+                { color = "FFD700", name = "Baelann Swiftcurrent", loc = "Valanaar, Zephras Isle" },
+                { color = "FFD700", name = "Fenn Fairweather", loc = "Shen'dar Village, Zephras Isle" },
+                { color = "FFD700", name = "Krix", loc = "Powderfuse Port, Riverglades" },
+                { color = "FFD700", name = "Myizz Luckycatch", loc = "Booty Bay, Stranglethorn Vale" },
+              },
+            },
+            {
+              type = "text",
+              text = "NOTE: Every route's Fishing trainer also teaches Journeyman Fishing once you reach level 10.",
+            },
+            {
+              type = "banner",
+              text = "Fishing: 75 - 130",
+            },
+            {
+              type = "cards",
+              cols = 1,
+              cards = {
+                {
+                  title = "|cFF1EFF00[Journeyman Fishing]|r",
+                  req = "Requires Character Level 10; Raises Cap [75] > [150]. Also requires: Fishing 50, 5s. Any Fishing trainer teaches it.",
+                  noIcon = true,
+                },
+              },
+            },
+            {
+              type = "banner",
+              text = "Fishing: 130 - 205",
+            },
+            {
+              type = "cards",
+              cols = 1,
+              cards = {
+                {
+                  title = "|cFF1EFF00[Expert Fishing - The Bass and You]|r",
+                  req = "Requires Character Level 20; Fishing 125; 1g; Raises Cap [150] > [225]",
+                  chips = {
+                    { color = "FFD700", name = "Old Man Heming", loc = "Booty Bay, Stranglethorn Vale" },
+                  },
+                },
+              },
+            },
+            {
+              type = "banner",
+              text = "Artisan Fishing Quest",
+            },
+            {
+              type = "cards",
+              cols = 1,
+              cards = {
+                {
+                  title = "|cFFFFD700[! Nat Pagle, Angler Extreme]|r",
+                  req = "Requires Character Level 35, Fishing 225",
+                  chips = {
+                    { color = "FFD700", name = "Nat Pagle", loc = "Tidefury Cove, Dustwallow Marsh" },
+                  },
+                  noIcon = true,
+                },
               },
             },
           },
         },
         {
-          type = "banner",
-          text = "Artisan Fishing Quest",
-        },
-        {
-          type = "cards",
-          cols = 1,
-          cards = {
+          label = "Cooking",
+          blocks = {
             {
-              title = "|cFFFFD700[! Nat Pagle, Angler Extreme]|r",
-              req = "Requires Character Level 35, Fishing 225",
-              chips = {
-                { color = "FFD700", name = "Nat Pagle", loc = "Tidefury Cove, Dustwallow Marsh" },
-              },
-              noIcon = true,
+              type = "banner",
+              text = "Cooking: 1 - 100",
             },
-          },
-        },
-        {
-          type = "banner",
-          text = "Artisan Cooking Quest",
-        },
-        {
-          type = "cards",
-          cols = 1,
-          cards = {
             {
-              title = "|cFF1EFF00[Artisan Cook]|r",
-              req = "Requires Character Level 35; Cooking 225; Raises Cap [225] > [300]",
-              chips = {
-                { color = "FFD700", name = "Dirge Quikcleave", loc = "Gadgetzan, Tanaris" },
+              type = "cards",
+              cols = 1,
+              cards = {
+                {
+                  title = "|cFF1EFF00[Apprentice Cook]|r",
+                  req = "No level/skill requirement; Raises Cap [0] > [75]",
+                  note = "SOURCE: wow-professions.com's Forever guide. Every trainer teaches both Apprentice and Journeyman Cooking.",
+                  noIcon = true,
+                },
               },
-              noIcon = true,
+            },
+            {
+              type = "chips",
+              label = "Horde cooking trainers",
+              chips = {
+                { color = "FF0000", name = "Zamja", loc = "Orgrimmar, Durotar" },
+                { color = "FF0000", name = "Aska Mistrunner", loc = "Thunder Bluff, Mulgore" },
+                { color = "FF0000", name = "Eunice Burch", loc = "Undercity, Tirisfal Glades" },
+                { color = "FF0000", name = "Cook Torka", loc = "Razor Hill, Durotar" },
+                { color = "FF0000", name = "Pyall Silentstride", loc = "Bloodhoof Village, Mulgore" },
+                { color = "FF0000", name = "Gorg", loc = "Rog'mar, Riverglades" },
+                { color = "FF0000", name = "Mudduk", loc = "Grom'gol Base Camp, Stranglethorn Vale" },
+                { color = "FF0000", name = "Duhng", loc = "The Barrens" },
+                { color = "FF0000", name = "William Pickman", loc = "Brill, Tirisfal Glades" },
+              },
+            },
+            {
+              type = "chips",
+              label = "Alliance cooking trainers",
+              chips = {
+                { color = "66B2FF", name = "Alegorn", loc = "Darnassus, Teldrassil" },
+                { color = "66B2FF", name = "Daryl Riknussun", loc = "Ironforge, Dun Morogh" },
+                { color = "66B2FF", name = "Stephen Ryback", loc = "Stormwind City, Elwynn Forest" },
+                { color = "66B2FF", name = "Katherine Lee", loc = "Dalaran, Alterac Mountains" },
+                { color = "66B2FF", name = "Paige", loc = "Dalaran, Alterac Mountains" },
+                { color = "66B2FF", name = "Cook Ghilm", loc = "Gol'Bolar Quarry, Dun Morogh" },
+                { color = "66B2FF", name = "Gremlock Pilsnor", loc = "Kharanos, Dun Morogh" },
+                { color = "66B2FF", name = "Tomas", loc = "Goldshire, Elwynn Forest" },
+                { color = "66B2FF", name = "Crystal Boughman", loc = "Lakeshire, Redridge Mountains" },
+                { color = "66B2FF", name = "Zarrin", loc = "Dolanaar, Teldrassil" },
+              },
+            },
+            {
+              type = "chips",
+              label = "Neutral cooking trainers",
+              chips = {
+                { color = "FFD700", name = "Nyalah Brightfire", loc = "Valanaar, Zephras Isle" },
+                { color = "FFD700", name = "Zerril Softbreeze", loc = "Shen'dar Village, Zephras Isle" },
+              },
+            },
+            {
+              type = "cards",
+              cols = 1,
+              cards = {
+                {
+                  title = "|cFF1EFF00[Journeyman Cook]|r",
+                  req = "Raises Cap [75] > [150]",
+                  note = "Every Cooking trainer teaches it. Learn it at 50, before 75",
+                  noIcon = true,
+                },
+              },
+            },
+            {
+              type = "banner",
+              text = "Cooking: 100 - 175",
+            },
+            {
+              type = "cards",
+              cols = 1,
+              cards = {
+                {
+                  title = "|cFF1EFF00[Expert Cookbook]|r",
+                  req = "Cooking 125; Raises Cap [150] > [225]",
+                  chips = {
+                    { color = "FF0000", name = "Wulan", loc = "Shadowprey Village, Desolace" },
+                    { color = "66B2FF", name = "Shandrina", loc = "Silverwind Refuge, Ashenvale" },
+                  },
+                },
+              },
+            },
+            {
+              type = "banner",
+              text = "Artisan Cooking Quest",
+            },
+            {
+              type = "cards",
+              cols = 1,
+              cards = {
+                {
+                  title = "|cFF1EFF00[Artisan Cook]|r",
+                  req = "Requires Character Level 35; Cooking 225; Raises Cap [225] > [300]",
+                  chips = {
+                    { color = "FFD700", name = "Dirge Quikcleave", loc = "Gadgetzan, Tanaris" },
+                  },
+                  noIcon = true,
+                },
+              },
             },
           },
         },
@@ -753,10 +821,10 @@ FishingCooking = {
           cols = 1,
           cards = {
             {
-              title = "|cFFFFFFFF[Recipe: Slitherskin Mackerel]|r",
               chips = {
                 { loc = "Sen'jin Village, Durotar", color = "FF0000", name = "Zansoa" },
               },
+              title = "|cFFFFFFFF[Recipe: Slitherskin Mackerel]|r",
             },
             {
               chips = {
@@ -791,23 +859,23 @@ FishingCooking = {
               note = "No Orgrimmar vendor - buy on the Auction House or in Thunder Bluff instead.",
             },
             {
-              req = "Cost: 1g",
-              title = "|cFF1EFF00[Expert Fishing - The Bass and You]|r",
               chips = {
                 { loc = "Booty Bay, Stranglethorn Vale", color = "FFD700", name = "Old Man Heming" },
               },
+              title = "|cFF1EFF00[Expert Fishing - The Bass and You]|r",
+              req = "Cost: 1g",
             },
             {
+              chips = {
+                { loc = "Booty Bay, Stranglethorn Vale", color = "FFD700", name = "Kelsey Yance" },
+              },
               title = "|cFFFFFFFF[Recipe: Mithril Head Trout]|r",
-              chips = {
-                { loc = "Booty Bay, Stranglethorn Vale", color = "FFD700", name = "Kelsey Yance" },
-              },
             },
             {
-              title = "|cFFFFFFFF[Recipe: Filet of Redgill]|r",
               chips = {
                 { loc = "Booty Bay, Stranglethorn Vale", color = "FFD700", name = "Kelsey Yance" },
               },
+              title = "|cFFFFFFFF[Recipe: Filet of Redgill]|r",
             },
             {
               chips = {
