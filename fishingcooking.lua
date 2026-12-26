@@ -600,7 +600,7 @@ FishingCooking = {
               cards = {
                 {
                   title = "|cFF1EFF00[Apprentice Fishing]|r",
-                  req = "1s",
+                  req = "Cost: 1s",
                   note = "Every route's Fishing trainer also teaches Journeyman Fishing once you reach level 10.",
                   noIcon = true,
                 },

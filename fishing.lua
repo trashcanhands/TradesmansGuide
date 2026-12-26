@@ -256,7 +256,7 @@ Fishing = {
           cards = {
             {
               title = "|cFF1EFF00[Apprentice Fishing]|r",
-              req = "1s",
+              req = "Cost: 1s",
               note = "Every trainer also teaches Journeyman Fishing. Each starting zone, and several other zones, has its own trainer, usually next to the water.",
               noIcon = true,
             },
@@ -341,11 +341,11 @@ Fishing = {
           cols = 1,
           cards = {
             {
+              note = "Also requires Character Level 20 and Fishing 125. Also sold on the Auction House.",
               chips = {
-                { color = "FFD700", name = "Old Man Heming", loc = "Booty Bay, Stranglethorn Vale" },
+                { loc = "Booty Bay, Stranglethorn Vale", name = "Old Man Heming", color = "FFD700" },
               },
               req = "Cost: 1g",
-              note = "Also requires Character Level 20 and Fishing 125. Also sold on the Auction House.",
               title = "|cFF1EFF00[Expert Fishing - The Bass and You]|r",
             },
           },
