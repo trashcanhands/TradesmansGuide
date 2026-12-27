@@ -7,7 +7,7 @@ Re-built, sadly, from TurtleWow for WoW: Forever
 Features
 
 - Nine profession guides: Alchemy, Blacksmithing, Cooking, Enchanting, Engineering, First Aid, Fishing, Leatherworking and Tailoring.
-- Fishing+Cooking guide: wow-professions.com's combined route for leveling both at once, alongside the standalone Fishing and Cooking pages.
+- Fishing+Cooking guide: a combined route for leveling both at once, alongside the standalone Fishing and Cooking pages.
 - Camping guide: the shared campfire/camp-item system, covering every profession's camp items and crafting stations in one reference page.
 - Full material lists up front, so you know what to gather or buy before you start.
 - Step-by-step skill ranges showing what to craft and the materials each range needs.
@@ -77,9 +77,9 @@ The window and minimap button positions are not saved between sessions.
 Notes
 
 - Requires a WoW: Forever client (Interface `16001`, the beta value). The interface number may need to change when Forever releases.
-- wow-professions.com is this guide's primary source of truth. Until the official wiki covers Forever, every crafting page (Alchemy, Blacksmithing, Camping, Cooking, Enchanting, Engineering, First Aid, Fishing, Fishing+Cooking, Leatherworking, Tailoring) is built from wow-professions.com's Forever leveling guides. Every section is stamped in-game: VERIFIED means the content matches wow-professions.com's Forever guide. UNVERIFIED means wow-professions.com itself calls that range untested in the Forever beta, and the route shown is a Classic-era carryover until it's confirmed.
-- Herbalism and Mining have no Forever guide on wow-professions.com yet, so those two pages use wow-professions.com's Classic guide instead, stamped SOURCE: wow-professions.com (Classic guide). Gathering node placements appear to have changed in Forever versus Classic, so the bundled farming route maps for these two professions aren't confirmed accurate yet - new maps will need to be built from scratch once the actual Forever node layout is known. Until then, both pages live on the Classic (Pending) tab.
-- Skinning has no guide of any kind on wow-professions.com, but its route and farming maps come from Wowhead's dedicated WoW: Forever Skinning guide (wowhead.com/forever) rather than a Classic one - that source already reflects Forever's node layout, so despite not being wow-professions.com-sourced, Skinning stays on the Forever Updated tab, stamped VERIFIED: Wowhead Forever guide.
+- Every crafting page (Alchemy, Blacksmithing, Camping, Cooking, Enchanting, Engineering, First Aid, Fishing, Fishing+Cooking, Leatherworking, Tailoring) is built from the WoW: Forever leveling guides. Sections marked UNVERIFIED are ranges that are still untested in the Forever beta; the route shown is a Classic-era carryover until it's confirmed.
+- Herbalism and Mining have no Forever guide yet, so those two pages use the Classic guide instead. Gathering node placements appear to have changed in Forever versus Classic, so the bundled farming route maps for these two professions aren't confirmed accurate yet - new maps will need to be built from scratch once the actual Forever node layout is known. Until then, both pages live on the Classic (Pending) tab.
+- Skinning's route and farming maps come from Wowhead's dedicated WoW: Forever Skinning guide (wowhead.com/forever) rather than a Classic one - that source already reflects Forever's node layout, so Skinning stays on the Forever Updated tab.
 - This guide was originally written for Turtle WoW (Rest In Peace). Recipe, vendor and zone details may differ on Forever, so double-check anything that looks off.
 - The original Turtle WoW (1.12) version is preserved in the git history at commit `7edd6c0`. It uses a different API and will not load on Forever. RIP.
 

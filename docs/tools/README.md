@@ -55,17 +55,16 @@ a mean-error number.
 
 ## Source images
 
-Convert from the original `.webp` files on wow-professions.com
-(`https://www.wow-professions.com/images/forever/`), not from
-screenshots or PNG copies. The shell can't reach the site, so fetch
+Convert from the original `.webp` source files, not from
+screenshots or PNG copies. The shell can't reach the host, so fetch
 them through the browser. Leather and Wool Farming are both current
 with their WebP originals as of 2026-12-03.
 
 **Resize to 1024px wide before encoding.** Every existing single-tile
 map in this addon (Mining, Herbalism, Skinning - check with the
 one-liner below) is exactly 1024px or 512px wide; nothing else
-appears anywhere in the repo. The site's WebP files are not - they
-come down at whatever size wow-professions.com happens to serve
+appears anywhere in the repo. The source WebP files are not - they
+come down at whatever size they happen to be served at
 (750x450, 1022x668, 1002x668, ...). Encoding at that native size
 produces a `.blp` that decodes to a perfectly clean image in
 `blp_decode.py` (so this is easy to miss by checking the decode
