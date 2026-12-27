@@ -4,7 +4,7 @@ WoolFarming = {
 
   sections = {
     {
-      title = "Best Spots: Level |cFF33FFFF21-25|r Mobs  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+      title = "Best Spots: Level |cFF33FFFF21-25|r Mobs",
       description = [[Enemy levels: |cFF33FFFF21-25|r
 Drop rate: Wool Cloth about once every 4 kills, only a little Linen Cloth. A level |cFF33FFFF21|r
 mob drops it as often as a level |cFF33FFFF25|r one, so pick the lowest-level spot you can handle -
@@ -60,7 +60,7 @@ ZONE OPTIONS:
       }
     },
     {
-      title = "Low Level Spots: Level |cFF33FFFF16-20|r Mobs  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+      title = "Low Level Spots: Level |cFF33FFFF16-20|r Mobs",
       description = [[Enemy levels: |cFF33FFFF16-20|r
 Drop rate: Wool Cloth about once every 5 kills - expect a lot of Linen Cloth too,
 since these mobs drop it almost as often. There's no major difference between these

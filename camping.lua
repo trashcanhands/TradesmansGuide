@@ -34,10 +34,6 @@ Camping = {
           text = "CAMPFIRE KITS",
         },
         {
-          type = "text",
-          text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-        },
-        {
           type = "cards",
           cols = 1,
           cards = {
@@ -509,7 +505,7 @@ Camping = {
         },
         {
           type = "text",
-          text = "Many higher-level recipes need a nearby station; wow-professions.com notes that none have been found in the open world, so for now they only exist at camps. Anyone at a camp with the station can use it. To place one: reach the required skill, obtain and learn the station's Blueprint, craft the station, place a campfire, then use the station from your bags next to it.",
+          text = "Many higher-level recipes need a nearby station; none have been found in the open world, so for now they only exist at camps. Anyone at a camp with the station can use it. To place one: reach the required skill, obtain and learn the station's Blueprint, craft the station, place a campfire, then use the station from your bags next to it.",
         },
         {
           type = "cards",
@@ -616,12 +612,12 @@ Camping = {
     "------------------------------------------------------------------------------------------------",
     "|cFF33FFFFNote 2|r - Expert kit level",
     "------------------------------------------------------------------------------------------------",
-    "The Expert kit learns at a lower level than it can be used, which wow-professions.com flags as",
-    "possibly a bug rather than intended.",
+    "The Expert kit learns at a lower level than it can be used, which may be",
+    "a bug rather than intended.",
     "------------------------------------------------------------------------------------------------",
     "|cFF33FFFFNote 3|r - Tier 3 camp items",
     "------------------------------------------------------------------------------------------------",
-    "wow-professions.com hasn't confirmed whether a tier 3 item also grants the tier 2 item's",
+    "It is unconfirmed whether a tier 3 item also grants the tier 2 item's",
     "effect (e.g. whether a Master Forge also functions as an Anvil).",
   },
 }

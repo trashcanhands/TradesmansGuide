@@ -4,7 +4,7 @@ LeatherFarming = {
 
   sections = {
     {
-      title = "Light Leather  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+      title = "Light Leather",
       description = [[Enemy levels: |cFF33FFFF12-22|r
 Best farming levels: |cFF33FFFF16-20|r
 ------------------------------------------------------------------------------------------------
@@ -50,7 +50,7 @@ ZONE OPTIONS:
       }
     },
     {
-      title = "Medium Leather  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+      title = "Medium Leather",
       description = [[Enemy levels: |cFF33FFFF22-32|r
 Best farming levels: |cFF33FFFF28-32|r
 ------------------------------------------------------------------------------------------------
@@ -99,7 +99,7 @@ ZONE OPTIONS:
       }
     },
     {
-      title = "Heavy Leather  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+      title = "Heavy Leather",
       description = [[Enemy levels: |cFF33FFFF32-47|r
 Best farming levels: |cFF33FFFF40-44|r
 ------------------------------------------------------------------------------------------------
@@ -142,7 +142,7 @@ ZONE OPTIONS:
       }
     },
     {
-      title = "Thick Leather  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+      title = "Thick Leather",
       description = [[Enemy levels: |cFF33FFFF40-51|r
 Best farming levels: |cFF33FFFF48-51|r
 ------------------------------------------------------------------------------------------------
@@ -179,7 +179,7 @@ ZONE OPTIONS:
       }
     },
     {
-      title = "Rugged Leather  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+      title = "Rugged Leather",
       description = [[Enemy levels: |cFF33FFFF47-58|r
 Best farming levels: |cFF33FFFF55-58|r
 Winterspring is the best zone, but the others are almost as good and usually a lot

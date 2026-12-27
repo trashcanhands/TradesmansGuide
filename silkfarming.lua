@@ -4,7 +4,7 @@ SilkFarming = {
 
   sections = {
     {
-      title = "Best Spots: Level |cFF33FFFF31-40|r Mobs  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+      title = "Best Spots: Level |cFF33FFFF31-40|r Mobs",
       description = [[Enemy levels: |cFF33FFFF31-40|r
 Drop rate by mob level: |cFF33FFFF21-25|r 5%, |cFF33FFFF26-30|r 24%, |cFF33FFFF31-40|r 29%, |cFF33FFFF41-45|r 10%.
 Mobs below level |cFF33FFFF26|r rarely drop Silk Cloth, with some exceptions. Levels |cFF33FFFF31-40|r all drop
@@ -46,7 +46,7 @@ ZONE OPTIONS:
       }
     },
     {
-      title = "Low Level Spots: Level |cFF33FFFF26-30|r Mobs  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+      title = "Low Level Spots: Level |cFF33FFFF26-30|r Mobs",
       description = [[Enemy levels: |cFF33FFFF26-30|r
 The Hillsbrad Foothills gnolls are the best here if their Sling Mud debuff doesn't bother
 you. Otherwise, the mine is great for Horde and the Wetlands orcs are best for Alliance.

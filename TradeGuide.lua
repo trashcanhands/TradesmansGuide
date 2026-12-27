@@ -390,7 +390,7 @@ local function SplitLeadingInlineTrainerBlock(craftLines)
         local line = craftLines[idx]
         if line == "TRAIN:" then
             break
-        elseif line == "" or IsSeparatorLine(line) or (type(line) == "string" and line:find("VERIFIED", 1, true)) then
+        elseif line == "" or IsSeparatorLine(line) then
             idx = idx + 1
         else
             return nil, craftLines
@@ -1402,9 +1402,6 @@ local function NewGatheringGuide(globalName, layout)
     local guide = { ui = ui }
 
     function guide.clear()
-        if ui.verifiedText then
-            ui.verifiedText:Hide()
-        end
         if ui.notesFrame then
             ui.notesFrame:Hide()
         end
@@ -1477,16 +1474,7 @@ local function NewGatheringGuide(globalName, layout)
         local y = -14
         y = RenderPillRow(ui.bracketTabPool, tabItems, sectionIndex, 20, y, 810) - 4
 
-        local _, verifiedText, verifiedColor = ParseGatheringTitle(section.title)
-        ui.verifiedText:ClearAllPoints()
-        ui.verifiedText:SetPoint("TOP", contentChild, "TOP", 0, y)
-        if verifiedText then
-            ui.verifiedText:SetText("|c" .. (verifiedColor or "FFFFFFFF") .. verifiedText .. "|r")
-            ui.verifiedText:Show()
-        else
-            ui.verifiedText:Hide()
-        end
-        y = y - 18
+        y = y - 6
 
         local pageLabel = ParseGatheringTitle(section.title)
         local isTrainersPage = (pageLabel == "Trainers")
@@ -1653,10 +1641,6 @@ local function NewGatheringGuide(globalName, layout)
             headerText:Show()
         else
             headerText:Hide()
-        end
-
-        if not ui.verifiedText then
-            ui.verifiedText = contentChild:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
         end
 
         if not ui.notesFrame then
@@ -2850,8 +2834,7 @@ local HUB_CONTENT = {
     "----------------------------------------------------------------------------------------------",
     "Pick a gathering or crafting profession from the sidebar on the left to get started.",
     "",
-    "These guides are built specifically for |cFF1EFF00WOW:Forever|r, sourced from",
-    "wow-professions.com/forever and checked in-game.",
+    "These guides are built specifically for |cFF1EFF00WOW:Forever|r and checked in-game.",
     "",
     "----------------------------------------------------------------------------------------------",
     "PREFACE",
@@ -2864,10 +2847,6 @@ local HUB_CONTENT = {
     "Some recipes, plans, schematics, formulas, and patterns may require completing |cFFFFD700[! Quests]|r",
     "or are of |cFFFF8000[Limited supply]|r, so you will have to either camp their vendor or purchase",
     "from the |cFFFFFF00[Auction House]|r",
-    "",
-    "NOTE: Every route on every page is |cFF1EFF00VERIFIED|r against wow-professions.com's Forever guide.",
-    "Anything specific to one profession - an untested skill range, a beta disclaimer, a routing",
-    "quirk - is noted on that profession's own page instead of repeated here.",
     "",
     "----------------------------------------------------------------------------------------------",
     "GATHERING",
