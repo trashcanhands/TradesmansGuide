@@ -45,10 +45,6 @@ Fishing = {
           label = "1 - 75",
           blocks = {
             {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
-            {
               type = "cards",
               cols = 1,
               cards = {
@@ -83,10 +79,6 @@ Fishing = {
           label = "75 - 150",
           blocks = {
             {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
-            {
               type = "cards",
               cols = 1,
               cards = {
@@ -114,10 +106,6 @@ Fishing = {
         {
           label = "150 - 225",
           blocks = {
-            {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
             {
               type = "cards",
               cols = 1,
@@ -151,10 +139,6 @@ Fishing = {
         {
           label = "225 Quest",
           blocks = {
-            {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
             {
               type = "cards",
               cols = 1,
@@ -216,10 +200,6 @@ Fishing = {
         {
           label = "225 - 300",
           blocks = {
-            {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
             {
               type = "cards",
               cols = 1,

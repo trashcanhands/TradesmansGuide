@@ -11,10 +11,6 @@ MerchantsFavor = {
         },
         {
           type = "text",
-          text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-        },
-        {
-          type = "text",
           text = "|cFF33FFFFMerchant's Favor|r is a currency you earn by filling Waylaid Crates and handing them in at your faction's crafting camp. You spend it there on recipes, a mount, a pet, a tabard and titles. It is per character, so every character has to earn its own.",
         },
         {
@@ -403,10 +399,6 @@ MerchantsFavor = {
               text = "ARTISAN CRATES",
             },
             {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
-            {
               type = "cards",
               cols = 2,
               cards = {
@@ -516,10 +508,6 @@ MerchantsFavor = {
         },
         {
           type = "text",
-          text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-        },
-        {
-          type = "text",
           text = "Reputation comes from |cFFFFFFFF[Craftsman's Writ]|r quests. Writs give no Merchant's Favor. After Honored you get more reputation from writs and from Forged Delivery Receipts. If you complete all 150 writs in the game you reach Exalted with writs alone. If you don't want to do all of them, each Forged Delivery Receipt gives 50 reputation for 15 Merchant's Favor.",
         },
         {
@@ -563,10 +551,6 @@ MerchantsFavor = {
         {
           label = "Alchemy",
           blocks = {
-            {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
             {
               type = "text",
               text = "Opened writs on the Auction House are better than Sealed ones, because you know which writ and item you get. These writs use cheap materials, so there should always be enough. You can just buy the item on the Auction House, but if you have Alchemy you can make them yourself. Most recipes come from your trainer.",
@@ -947,10 +931,6 @@ MerchantsFavor = {
         {
           type = "banner",
           text = "RECIPES BY PROFESSION",
-        },
-        {
-          type = "text",
-          text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
         },
         {
           type = "text",
@@ -1513,10 +1493,6 @@ MerchantsFavor = {
             {
               type = "label",
               text = "MOUNT, PET, TABARD AND TITLES",
-            },
-            {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
             },
             {
               type = "cards",

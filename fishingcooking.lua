@@ -54,10 +54,6 @@ FishingCooking = {
           blocks = {
             {
               type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
-            {
-              type = "text",
               text = "Pick one starting route below. Mulgore (Horde) and Elwynn Forest (Alliance) are recommended since everything is close together. Learn Fishing, buy the recipe(s) plus a |cFFFFFFFF[Fishing Pole]|r and |cFFFFFFFF[Shiny Bauble]|r, equip the bauble, then fish until 75. Learn Journeyman Fishing at character level 10. Buy any |cFFFFFFFF[Aquadynamic Fish Attractor]|r you see and keep it.",
             },
             {
@@ -143,10 +139,6 @@ FishingCooking = {
         {
           label = "F 75-130 / C 1-100",
           blocks = {
-            {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
             {
               type = "banner",
               text = "FISHING",
@@ -262,10 +254,6 @@ FishingCooking = {
           blocks = {
             {
               type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
-            {
-              type = "text",
               text = "NOTE: Needs Expert Fishing (character level 20, Fishing 125) first. Cooking has no trained rank here - you just need Cooking 125 to read the Expert Cookbook (see below).",
             },
             {
@@ -336,10 +324,6 @@ FishingCooking = {
         {
           label = "Artisan Fishing Quest",
           blocks = {
-            {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
             {
               type = "cards",
               cols = 1,
@@ -418,10 +402,6 @@ FishingCooking = {
           label = "F 225-255 / C 175-225",
           blocks = {
             {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
-            {
               type = "banner",
               text = "FISHING",
             },
@@ -466,10 +446,6 @@ FishingCooking = {
         {
           label = "Artisan Cooking Quest",
           blocks = {
-            {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
             {
               type = "text",
               text = "Requires character level 35 and Cooking 225.",
@@ -519,10 +495,6 @@ FishingCooking = {
           label = "Fishing 255-300",
           blocks = {
             {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
-            {
               type = "label",
               text = "Fishing 255 - 300 in Feralas",
             },
@@ -556,10 +528,6 @@ FishingCooking = {
         {
           label = "Cooking 225-300",
           blocks = {
-            {
-              type = "text",
-              text = "|cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
-            },
             {
               type = "cards",
               cols = 1,
@@ -714,7 +682,7 @@ FishingCooking = {
                 {
                   title = "|cFF1EFF00[Apprentice Cook]|r",
                   req = "No level/skill requirement; Raises Cap [0] > [75]",
-                  note = "SOURCE: wow-professions.com's Forever guide. Every trainer teaches both Apprentice and Journeyman Cooking.",
+                  note = "Every trainer teaches both Apprentice and Journeyman Cooking.",
                   noIcon = true,
                 },
               },
@@ -914,7 +882,7 @@ FishingCooking = {
     "------------------------------------------------------------------------------------------------",
     "|cFF33FFFFNote 1|r - About this page",
     "------------------------------------------------------------------------------------------------",
-    "This page follows wow-professions.com's combined Fishing + Cooking route: the efficient path",
+    "This page is a combined Fishing + Cooking route: the efficient path",
     "for leveling both at once, catching fish and immediately cooking them as you go. It does not",
     "replace the standalone Fishing and Cooking pages, which cover each profession on its own if",
     "you are only leveling one of them.",

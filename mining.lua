@@ -4,7 +4,7 @@ Mining = {
 
     sections = {
         {
-            title = "Levels: [1-65]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [1-65]",
             description = [[------------------------------------------------------------------------------------------------
 Preface
 ------------------------------------------------------------------------------------------------
@@ -66,7 +66,7 @@ ZONE OPTIONS:
             }
         },
         {
-            title = "Levels: [65-125]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [65-125]",
             description = [[------------------------------------------------------------------------------------------------
 Ore List:
 |cFFFFFFFF[Tin Vein]|r (Mining 65)
@@ -113,7 +113,7 @@ Respawns are fast, so mob levels matter: outlevel the mobs before farming a cave
             }
         },
         {
-            title = "Levels: [125-175]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [125-175]",
             description = [[------------------------------------------------------------------------------------------------
 Ore List:
 |cFFFFFFFF[Iron Deposit]|r (Mining 125)
@@ -145,7 +145,7 @@ ZONE OPTIONS:
             }
         },
         {
-            title = "Levels: [175-245]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [175-245]",
             description = [[------------------------------------------------------------------------------------------------
 Ore List:
 |cFFFFFFFF[Mithril Deposit]|r (Mining 175)
@@ -169,7 +169,7 @@ ZONE OPTIONS:
             }
         },
         {
-            title = "Levels: [245-275]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [245-275]",
             description = [[------------------------------------------------------------------------------------------------
 Ore List:
 |cFFFFFFFF[Small Thorium Vein]|r (Mining 245)
@@ -197,7 +197,7 @@ ZONE OPTIONS:
             }
         },
         {
-            title = "Levels: [275-300]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [275-300]",
             description = [[------------------------------------------------------------------------------------------------
 Ore List:
 |cFFFFFFFF[Rich Thorium Vein]|r (Mining 275)
@@ -227,7 +227,7 @@ ZONE OPTIONS:
             }
         },
         {
-            title = "Smelting to 120 (optional)  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Smelting to 120 (optional)",
             description = [[------------------------------------------------------------------------------------------------
 With gold to spare, buy ore on the Auction House and smelt it to skip the first 120
 skill points.
@@ -244,7 +244,7 @@ Smelt Tin, Smelt Bronze and Smelt Silver are learned from your trainer.
 ------------------------------------------------------------------------------------------------]]
         },
         {
-            title = "Trainers  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Trainers",
             description = [[------------------------------------------------------------------------------------------------
 Journeyman, Expert and Artisan trainers:
 ------------------------------------------------------------------------------------------------
@@ -303,7 +303,7 @@ A +5 bonus lets you mine Iron Deposits at 120 instead of 125.
 ------------------------------------------------------------------------------------------------]]
         },
         {
-            title = "Forever Additions  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Forever Additions",
             description = [[------------------------------------------------------------------------------------------------
 Ore now stacks to 20 (up from 10).
 Every starting zone has a Junior Mining Trainer; they teach only up to skill 75 and

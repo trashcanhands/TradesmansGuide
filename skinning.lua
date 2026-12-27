@@ -4,7 +4,7 @@ Skinning = {
 
     sections = {
         {
-            title = "Levels: [1-75]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [1-75]",
             description = [[------------------------------------------------------------------------------------------------
 Preface
 ------------------------------------------------------------------------------------------------
@@ -42,7 +42,7 @@ Any starting zone works until about level 10.
             }
         },
         {
-            title = "Levels: [75-150]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [75-150]",
             description = [[------------------------------------------------------------------------------------------------
 TRAIN: |cFF1EFF00[Expert Skinning]|r (Requires Skinning 125; 50s; Raises Cap [150] > [225])
 Trainers: see the Trainers section.
@@ -67,7 +67,7 @@ ZONE OPTIONS:
             }
         },
         {
-            title = "Levels: [150-225]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [150-225]",
             description = [[------------------------------------------------------------------------------------------------
 TRAIN: |cFF1EFF00[Artisan Skinning]|r (Requires Skinning 200; 5g; Raises Cap [225] > [300])
 Trainers: see the Trainers section.
@@ -96,7 +96,7 @@ ZONE OPTIONS (pick one):
             }
         },
         {
-            title = "Levels: [225-250]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [225-250]",
             description = [[------------------------------------------------------------------------------------------------
 ZONE:
 |cFF33FF99Feralas|r - Mount up and go to the yeti cave at Feral Scar Vale in southern Feralas.
@@ -113,7 +113,7 @@ NOTE: When the cave empties out, skin the Frayfeather hippogryphs south of the c
             }
         },
         {
-            title = "Levels: [250-300]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [250-300]",
             description = [[------------------------------------------------------------------------------------------------
 ZONE:
 |cFF33FF99Un'Goro Crater|r - Fly to Marshal's Refuge. From 250, skin Ravasaurs, Ravasaur
@@ -127,7 +127,7 @@ NOTE: From 280, switch to the dinosaurs in the northwestern part of the crater i
             }
         },
         {
-            title = "Trainers  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Trainers",
             description = [[------------------------------------------------------------------------------------------------
 Journeyman, Expert and Artisan trainers:
 ------------------------------------------------------------------------------------------------
@@ -156,7 +156,7 @@ Artisan 5g. No character level is required for any rank.
 ------------------------------------------------------------------------------------------------]]
         },
         {
-            title = "Forever Additions  |cFF1EFF00VERIFIED: Wowhead Forever guide|r",
+            title = "Forever Additions",
             description = [[------------------------------------------------------------------------------------------------
 New Skinning Materials:
 |cFFFFFFFF[Fel Leather]|r and |cFFFFFFFF[Fel Hide]|r are used in endgame recipes.
@@ -166,7 +166,7 @@ calls these "herbs," which looks like a copy-paste error.)
 Pristine Leather, Pristine Hide and Pristine Scale can drop while skinning.
 Drop rates and requirements are unknown.
 
-Camping items for Campfires (also confirmed on wow-professions.com's camping guide):
+Camping items for Campfires:
       |cFFFFFFFF[Camp Chair]|r: skill 20, from the trainer. +2% crit chance, doesn't
       stack with Moonkin Aura.
       |cFFFFFFFF[Field Guide]|r: skill 140, drops from |cFF33FF99[Lady Anacondra]|r /

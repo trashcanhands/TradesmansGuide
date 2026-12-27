@@ -4,7 +4,7 @@ Herbalism = {
 
     sections = {
         {
-            title = "Levels: [1-70]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [1-70]",
             description = [[------------------------------------------------------------------------------------------------
 Preface
 ------------------------------------------------------------------------------------------------
@@ -62,7 +62,7 @@ a full lap - you just run in circles and pick the herbs as you see them.
             }
         },
         {
-            title = "Levels: [70-115]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [70-115]",
             description = [[------------------------------------------------------------------------------------------------
 Herb List:
 |cFFFFFFFF[Mageroyal]|r
@@ -89,7 +89,7 @@ ZONE OPTIONS:
             }
         },
         {
-            title = "Levels: [115-170]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [115-170]",
             description = [[------------------------------------------------------------------------------------------------
 TRAIN: |cFF1EFF00[Expert Herbalism]|r (Requires Herbalism 125; 50s; Raises Cap [150] > [225])
 Trainers: see the Trainers section.
@@ -122,7 +122,7 @@ ZONE OPTIONS:
             }
         },
         {
-            title = "Levels: [170-205]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [170-205]",
             description = [[------------------------------------------------------------------------------------------------
 Herb List:
 |cFFFFFFFF[Kingsblood]|r
@@ -148,7 +148,7 @@ ZONE OPTIONS:
             }
         },
         {
-            title = "Levels: [205-230]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [205-230]",
             description = [[------------------------------------------------------------------------------------------------
 TRAIN: |cFF1EFF00[Artisan Herbalism]|r (Requires Herbalism 200; 5g; Raises Cap [225] > [300])
 Learn it before you leave: neither Tanaris nor Searing Gorge has a trainer, and
@@ -172,7 +172,7 @@ ZONE OPTIONS:
             }
         },
         {
-            title = "Levels: [230-270]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [230-270]",
             description = [[------------------------------------------------------------------------------------------------
 Herb List:
 |cFFFFFFFF[Sungrass]|r
@@ -195,7 +195,7 @@ ZONE:
             }
         },
         {
-            title = "Levels: [270-300]  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Levels: [270-300]",
             description = [[------------------------------------------------------------------------------------------------
 Herb List:
 |cFFFFFFFF[Sungrass]|r
@@ -221,7 +221,7 @@ ZONE:
             }
         },
         {
-            title = "Trainers  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Trainers",
             description = [[------------------------------------------------------------------------------------------------
 Journeyman, Expert and Artisan trainers:
 ------------------------------------------------------------------------------------------------
@@ -258,7 +258,7 @@ Artisan 5g. No character level is required for any rank.
 ------------------------------------------------------------------------------------------------]]
         },
         {
-            title = "Skill Bonuses  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Skill Bonuses",
             description = [[|cFFFFFFFF[Enchant Gloves - Herbalism]|r +2 and |cFFFFFFFF[Enchant Gloves - Advanced Herbalism]|r +5, from an
       enchanter
 |cFFFFFFFF[Herbalist's Gloves]|r +5, a world drop; check the Auction House
@@ -272,7 +272,7 @@ NOTE: the herbs Serpentbloom requires are picked up in Wailing Caverns.
       requires Character Level 54.]],
         },
         {
-            title = "Forever Additions  |cFF1EFF00VERIFIED: wow-professions.com Forever guide|r",
+            title = "Forever Additions",
             description = [[------------------------------------------------------------------------------------------------
 New Herbs:
 |cFFFFFFFF[Marefoil]|r, |cFFFFFFFF[Demonsage]|r, |cFFFFFFFF[Death Lotus]|r, |cFFFFFFFF[Frilled Lichen]|r,
@@ -296,7 +296,7 @@ Silverleaf, so you can start picking herbs right away.
 Herb Seeds (found while picking herbs; plant in a Greenhouse or combine in
 a Seed Hybridizer): Commonplace, Uncommon, Unusual, Scarce.
 
-Camping items for Campfires (also confirmed on wow-professions.com's camping guide):
+Camping items for Campfires:
       |cFFFFFFFF[Incense Candle]|r: skill 20, from the trainer. Intellect buff, doesn't
       stack with Arcane Intellect.
       |cFFFFFFFF[Greenhouse]|r: skill 140, blueprint dropped by |cFF33FF99[Shadetooth]|r /
