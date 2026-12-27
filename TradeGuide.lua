@@ -1937,6 +1937,9 @@ local function BuildRecipeCard(index, x, y, width, cardData)
     card:SetWidth(width)
 
     local textX = 10 + 36 + 10
+    if cardData.noIcon then
+        textX = 12
+    end
     local textWidth = width - textX - 10
 
     local titleText = cardData.title
@@ -1944,7 +1947,7 @@ local function BuildRecipeCard(index, x, y, width, cardData)
         titleText = "|cFFFFD700[" .. cardData.subrange .. "]|r  " .. titleText
     end
 
-    local iconPath = ResolveCardIconPath(cardData.title)
+    local iconPath = (not cardData.noIcon) and ResolveCardIconPath(cardData.title) or nil
     if iconPath then
         card.icon:SetVertexColor(1, 1, 1, 1)
         card.icon:SetTexture("Interface\\Icons\\" .. iconPath)
@@ -1989,9 +1992,14 @@ local function BuildRecipeCard(index, x, y, width, cardData)
     end
 
     local textBlockHeight = -cursorY + 6
-    local cardHeight = math.max(36 + 20, textBlockHeight + 10)
+    local minHeight = cardData.noIcon and 30 or (36 + 20)
+    local cardHeight = math.max(minHeight, textBlockHeight + 10)
     card:SetHeight(cardHeight)
-    card.icon:Show()
+    if cardData.noIcon then
+        card.icon:Hide()
+    else
+        card.icon:Show()
+    end
     card:Show()
 
     return cardHeight
@@ -2127,7 +2135,7 @@ local function RenderChipRowFresh(chips, x, y, width)
     return rowY - rowHeight - 6
 end
 
-local function RenderBracketPills(globalName, brackets, activeIndex, x, y, width)
+local function RenderBracketPills(globalName, brackets, activeIndex, x, y, width, onSelect)
     for _, pill in ipairs(bracketPillButtons) do
         pill:Hide()
     end
@@ -2164,7 +2172,11 @@ local function RenderBracketPills(globalName, brackets, activeIndex, x, y, width
         pill:ClearAllPoints()
         pill:SetPoint("TOPLEFT", contentChild, "TOPLEFT", curX, curY)
         pill:SetScript("OnClick", function()
-            ShowLevelingBracket(globalName, idx)
+            if onSelect then
+                onSelect(idx)
+            else
+                ShowLevelingBracket(globalName, idx)
+            end
         end)
 
         if idx == activeIndex then
@@ -2374,11 +2386,248 @@ SetActiveCraftTab = function(globalName, tabIndex)
     end
 end
 
+-- Paged guide pages (Fishing, Fishing+Cooking, Camping, Merchant's Favor).
+-- A profession table with a `pages` list is drawn from structured blocks
+-- instead of being parsed out of the plain `content` lines. Each page is
+-- { label = "Tab name", blocks = {...}, pills = { { label=, blocks= }, ... } }
+-- or { label = ..., lines = {...} } for a plain legacy-style text page.
+-- `blocks` (if present) draw first, then the pill row, then the chosen
+-- pill's blocks. A profession `notes` list becomes a final Notes tab.
+-- Block types: banner, label, text, spacer, chips, cards.
+local pagedState = {}
+
+local function RenderBannerBlock(text, x, y, width)
+    local barHeight = 22
+    y = y - 8
+
+    local bar = contentChild:CreateTexture(nil, "BACKGROUND")
+    bar:SetColorTexture(0, 0, 0, 0.45)
+    bar:SetPoint("TOPLEFT", contentChild, "TOPLEFT", x, y)
+    bar:SetWidth(width)
+    bar:SetHeight(barHeight)
+    table.insert(textLines, bar)
+
+    local topBorder = contentChild:CreateTexture(nil, "ARTWORK")
+    topBorder:SetColorTexture(1, 0.82, 0, 0.7)
+    topBorder:SetPoint("BOTTOMLEFT", bar, "TOPLEFT", 0, 0)
+    topBorder:SetWidth(width)
+    topBorder:SetHeight(2)
+    table.insert(textLines, topBorder)
+
+    local bottomBorder = contentChild:CreateTexture(nil, "ARTWORK")
+    bottomBorder:SetColorTexture(1, 0.82, 0, 0.7)
+    bottomBorder:SetPoint("TOPLEFT", bar, "BOTTOMLEFT", 0, 0)
+    bottomBorder:SetWidth(width)
+    bottomBorder:SetHeight(2)
+    table.insert(textLines, bottomBorder)
+
+    local label = contentChild:CreateFontString(nil, "OVERLAY", "GameFontNormal")
+    label:SetPoint("LEFT", bar, "LEFT", 8, 0)
+    label:SetText(text)
+    label:SetTextColor(1, 1, 1)
+    label:Show()
+    table.insert(textLines, label)
+
+    return y - barHeight - 8
+end
+
+local function RenderLabelBlock(text, x, y, width)
+    y = y - 6
+
+    local label = contentChild:CreateFontString(nil, "OVERLAY", "GameFontNormal")
+    label:SetPoint("TOPLEFT", contentChild, "TOPLEFT", x, y)
+    label:SetWidth(width)
+    label:SetJustifyH("LEFT")
+    label:SetText(text)
+    label:SetTextColor(1, 0.82, 0)
+    label:Show()
+    table.insert(textLines, label)
+
+    local labelHeight = label:GetStringHeight()
+    if labelHeight < 15 then
+        labelHeight = 15
+    end
+    local labelWidth = label:GetStringWidth()
+    if labelWidth > width then
+        labelWidth = width
+    end
+
+    local rule = contentChild:CreateTexture(nil, "ARTWORK")
+    rule:SetColorTexture(1, 0.82, 0, 0.6)
+    rule:SetPoint("TOPLEFT", label, "BOTTOMLEFT", 0, -1)
+    rule:SetWidth(labelWidth)
+    rule:SetHeight(2)
+    table.insert(textLines, rule)
+
+    return y - labelHeight - 5
+end
+
+local function RenderTextBlock(text, x, y, width)
+    local line = contentChild:CreateFontString(nil, "OVERLAY", "GameFontNormal")
+    line:SetPoint("TOPLEFT", contentChild, "TOPLEFT", x, y)
+    line:SetWidth(width)
+    line:SetJustifyH("LEFT")
+    line:SetText(text)
+    line:SetTextColor(1, 1, 0.6)
+    line:Show()
+    table.insert(textLines, line)
+
+    local lineHeight = line:GetStringHeight()
+    if lineHeight < 15 then
+        lineHeight = 15
+    end
+    return y - lineHeight - 4
+end
+
+local function RenderPageBlocks(blocks, x, y, width, cardState)
+    for _, blk in ipairs(blocks) do
+        local kind = blk.type
+        if kind == "banner" then
+            y = RenderBannerBlock(blk.text, x, y, width)
+        elseif kind == "label" then
+            y = RenderLabelBlock(blk.text, x, y, width)
+        elseif kind == "text" then
+            y = RenderTextBlock(blk.text, x, y, width)
+        elseif kind == "spacer" then
+            y = y - (blk.height or 8)
+        elseif kind == "chips" then
+            if blk.label then
+                y = RenderLabelBlock(blk.label, x, y, width)
+            end
+            y = RenderChipRowFresh(blk.chips, x, y, width)
+        elseif kind == "cards" then
+            local cols = blk.cols or 2
+            local gap = 10
+            local cardWidth = (width - gap * (cols - 1)) / cols
+            local cards = blk.cards
+            local i = 1
+            while i <= #cards do
+                local rowHeight = 0
+                local rowFrames = {}
+                for c = 0, cols - 1 do
+                    local cardData = cards[i + c]
+                    if cardData then
+                        cardState.index = cardState.index + 1
+                        local h = BuildRecipeCard(cardState.index, x + c * (cardWidth + gap), y, cardWidth, cardData)
+                        table.insert(rowFrames, craftCardFrames[cardState.index])
+                        if h > rowHeight then
+                            rowHeight = h
+                        end
+                    end
+                end
+                for _, frame in ipairs(rowFrames) do
+                    frame:SetHeight(rowHeight)
+                end
+                y = y - rowHeight - gap
+                i = i + cols
+            end
+        end
+    end
+    return y
+end
+
+local function PagedTabList(data)
+    local tabs = {}
+    for _, page in ipairs(data.pages) do
+        table.insert(tabs, page)
+    end
+    if data.notes then
+        table.insert(tabs, { label = "Notes", lines = data.notes })
+    end
+    return tabs
+end
+
+local function RenderPagedPage(globalName)
+    local data = _G[globalName]
+    local state = pagedState[globalName]
+    local tabs = PagedTabList(data)
+    local page = tabs[state.tab] or tabs[1]
+    HighlightCraftTab(state.tab)
+
+    if page.lines then
+        DisplayContent(page.lines, data, CRAFT_CONTENT_TOP, 10)
+        return
+    end
+
+    ClearContent()
+    if data.headerText then
+        headerText:SetText(data.headerText)
+        headerText:Show()
+    else
+        headerText:Hide()
+    end
+
+    local leftMargin = 10
+    local contentWidth = 840 - leftMargin
+    local cardState = { index = 0 }
+    local y = CRAFT_CONTENT_TOP
+
+    if page.blocks then
+        y = RenderPageBlocks(page.blocks, leftMargin, y, contentWidth, cardState)
+    end
+
+    if page.pills then
+        local active = state.pill[state.tab] or 1
+        if active > #page.pills then
+            active = 1
+        end
+        y = RenderBracketPills(globalName, page.pills, active, leftMargin, y, contentWidth, function(idx)
+            state.pill[state.tab] = idx
+            RenderPagedPage(globalName)
+            contentFrame:SetVerticalScroll(0)
+        end)
+        y = y - 10
+        y = RenderPageBlocks(page.pills[active].blocks, leftMargin, y, contentWidth, cardState)
+    end
+
+    contentChild:SetHeight(math.abs(y) + 20)
+    contentFrame:UpdateScrollChildRect()
+end
+
+local function ShowPagedProfession(globalName)
+    ClearAllGathering()
+    local data = _G[globalName]
+    currentCraftProfession = globalName
+
+    local state = pagedState[globalName]
+    if not state then
+        state = { tab = 1, pill = {} }
+        pagedState[globalName] = state
+    end
+
+    local tabs = PagedTabList(data)
+    craftTabBar:Show()
+    for idx, btn in ipairs(craftTabButtons) do
+        local page = tabs[idx]
+        if page then
+            btn:SetText(page.label)
+            btn:ClearAllPoints()
+            btn:SetPoint("LEFT", craftTabBar, "LEFT", 6 + (idx - 1) * 114, 0)
+            btn:SetScript("OnClick", function()
+                state.tab = idx
+                RenderPagedPage(globalName)
+                contentFrame:SetVerticalScroll(0)
+            end)
+            btn:Show()
+        else
+            btn:Hide()
+        end
+    end
+
+    RenderPagedPage(globalName)
+    contentFrame:SetVerticalScroll(0)
+end
+
 local function ShowCraftProfession(globalName)
     ClearAllGathering()
     local data = _G[globalName]
-    if not data or not data.content then
+    if not data or not (data.content or data.pages) then
         print("ERROR: " .. globalName .. " data not found!")
+        return
+    end
+
+    if data.pages then
+        ShowPagedProfession(globalName)
         return
     end
 
@@ -2409,6 +2658,13 @@ local function ShowCraftProfession(globalName)
     end
 
     craftTabBar:Show()
+    for idx, label in ipairs(CRAFT_TABS) do
+        local btn = craftTabButtons[idx]
+        btn:SetText(label)
+        btn:ClearAllPoints()
+        btn:SetPoint("LEFT", craftTabBar, "LEFT", 6 + (idx - 1) * 114, 0)
+        btn:Show()
+    end
     if data.vendorRecipes and not struct.hasTrainers then
         craftTabButtons[3]:SetText("Vendors")
         craftTabButtons[4]:Hide()
