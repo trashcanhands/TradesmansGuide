@@ -3,7 +3,7 @@
 ## Notes: Efficient leveling for all of your professions.
 ## Author: trashcanhands
 ## IconTexture: Interface\AddOns\TradeGuide\icon
-## Version: 2.4.1
+## Version: 2.4.2
 ## SavedVariables: TradeGuideDB
 ## X-Curse-Project-ID: 1785315
 
